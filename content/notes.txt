@@ -1,0 +1,213 @@
+# 關鍵字 regex|重點
+^clavicle$|最常骨折的骨之一,好發於中 1/3 與外 1/3 交界。唯一水平走向的長骨,連接上肢與軀幹。
+^scapula$|位於第 2–7 肋後方。關節盂與肱骨頭形成盂肱關節;喙突附著:胸小肌、喙肱肌、肱二頭肌短頭。
+^humerus$|骨折與神經:外科頸→腋神經;骨幹中段(橈神經溝)→橈神經;內上髁→尺神經;髁上→正中神經。
+^radius$|橈骨遠端骨折向背側移位=Colles 骨折(跌倒手撐地)。橈骨頭與環狀韌帶形成近端橈尺關節。
+^ulna$|鷹嘴為肱三頭肌止點;滑車切跡與肱骨滑車形成肘關節主要鉸鏈。
+^scaphoid$|最常骨折的腕骨,解剖鼻煙盒壓痛。近端血流由遠端逆行供應,易缺血性壞死。
+^lunate$|最常脫位的腕骨,可壓迫腕隧道內正中神經。
+^hamate$|鉤骨鉤構成 Guyon 管外側界,骨折可傷及尺神經深支。
+^hip bone$|由髂骨、坐骨、恥骨在髖臼融合。髂前上棘:縫匠肌、腹股溝韌帶;坐骨結節:膕旁肌。
+^femur$|股骨頸骨折可傷及旋股內側動脈的支持帶分支,造成股骨頭缺血性壞死。
+^patella$|人體最大的種子骨,位於股四頭肌腱內。
+^tibia$|內側髁上接內側半月板;內踝為其遠端。前內側面僅覆蓋皮膚,易開放性骨折。
+^fibula$|不承重。腓總神經繞過腓骨頸,骨折造成垂足(foot drop)。
+^talus$|無肌肉附著;血流逆行供應,頸部骨折易缺血性壞死。與脛腓骨形成踝關節。
+^calcaneus$|最大的跗骨;載距突支撐距骨,屈拇趾長肌腱走行其下方。
+^atlas$|無椎體、無棘突。寰枕關節負責點頭(「是」)。
+^axis$|齒突為特徵。寰樞關節負責搖頭(「不」)。
+cervical vertebra$|頸椎特徵:橫突孔(C1–C6 有椎動脈通過)、棘突分叉;C7 為隆椎。
+thoracic vertebra$|胸椎特徵:肋凹、棘突長而斜向下、心形椎體。
+lumbar vertebra$|腰椎特徵:椎體大呈腎形、棘突短而寬。脊髓止於 L1–L2,腰椎穿刺於 L3–L4 或 L4–L5。
+^intervertebral disk|外為纖維環、內為髓核。最常突出於 L4–L5、L5–S1,往後外側,壓迫「下一節」神經根。
+^sacrum$|由 5 塊薦椎融合。薦岬為骨盆入口標誌。
+^sternum|^manubrium$|^body of sternum$|胸骨角(Louis 角)位於 T4–T5:第 2 肋、主動脈弓起止、氣管分叉、上下縱膈分界。
+^mandible$|唯一可動的顱骨。下齒槽神經由下頜孔進入,由頦孔穿出為頦神經。
+^sphenoid bone$|蝶骨孔道:視神經管(CN II)、眶上裂(III, IV, V1, VI)、圓孔(V2)、卵圓孔(V3)、棘孔(中硬腦膜動脈)。蝶鞍容納腦下垂體。
+^temporal bone$|內耳道(CN VII, VIII)、莖乳孔(CN VII 出)、頸動脈管;翼點附近骨折可傷中硬腦膜動脈→硬腦膜外血腫。
+^occipital bone$|枕骨大孔(延腦、椎動脈、CN XI 脊髓根);舌下神經管(CN XII)。頸靜脈孔位於顳枕骨之間(IX, X, XI)。
+^ethmoid$|篩板供嗅神經(CN I)通過;骨折造成嗅覺喪失、腦脊髓液鼻漏。
+^hyoid bone$|不與其他骨形成關節,位於 C3 高度。骨折提示勒頸。
+rib$|真肋 1–7、假肋 8–12、浮肋 11–12。肋溝內由上而下:靜脈、動脈、神經(VAN),穿刺應沿下位肋骨上緣。
+^ascending aorta$|分支只有左、右冠狀動脈。
+^arch of aorta$|分支順序:頭臂動脈幹、左總頸動脈、左鎖骨下動脈。起止皆在 T4–T5(胸骨角)。左喉返神經繞其下方。
+^abdominal aorta$|T12 穿過橫膈,L4 分叉。不成對分支:腹腔幹 T12、腸繫膜上動脈 L1、腸繫膜下動脈 L3;腎動脈約 L1–L2。
+^celiac trunk$|T12 高度。三大分支:胃左動脈、脾動脈、總肝動脈。供應前腸。
+superior mesenteric artery|L1 高度,供應中腸(十二指腸遠段至橫結腸近 2/3)。左腎靜脈與十二指腸第三部走行於其與主動脈之間。
+^inferior mesenteric artery$|L3 高度,供應後腸(橫結腸遠 1/3 至直腸上段):左結腸、乙狀結腸、直腸上動脈。
+^splenic artery$|腹腔幹最大分支,迂曲走行於胰臟上緣;胃後壁潰瘍可侵蝕之。
+gastroduodenal artery|走行於十二指腸第一部後方;後壁潰瘍穿孔可造成大出血。
+^hepatic artery proper$|走在肝十二指腸韌帶內:膽總管在右前、肝動脈在左前、門靜脈在後。
+^common carotid artery$|約 C4(甲狀軟骨上緣)分為內、外頸動脈。
+^internal carotid artery$|頸部無分支。末端分為大腦前動脈與大腦中動脈。頸動脈竇由 CN IX 感受血壓。
+^vertebral artery$|鎖骨下動脈第一分支,穿 C1–C6 橫突孔,經枕骨大孔入顱,合成基底動脈。
+^subclavian artery$|過第 1 肋外緣後改名腋動脈。分支 VIT C D:椎動脈、胸內動脈、甲狀頸幹、肋頸幹、肩胛背動脈。
+^anterior cerebral artery$|供應大腦半球內側面;阻塞→對側下肢無力與感覺喪失。
+middle cerebral artery|供應大腦外側面;阻塞→對側臉與上肢為主的無力,優勢半球合併失語。豆紋動脈為高血壓出血好發處。
+posterior cerebral artery|供應枕葉與顳葉下面;阻塞→對側同名半盲(常保留黃斑部)。
+^anterior communicating artery$|顱內囊狀動脈瘤最常見部位;可壓迫視交叉。
+^posterior communicating artery$|動脈瘤可壓迫動眼神經(瞳孔放大、眼瞼下垂)。
+^axillary artery$|第 1 肋外緣至大圓肌下緣,以胸小肌分三段,各有 1、2、3 條分支。
+^brachial artery$|血壓測量聽診處。於肘窩分為橈動脈與尺動脈。肘窩由外而內:二頭肌腱、動脈、正中神經(TAN)。
+^deep brachial artery$|與橈神經伴行於橈神經溝。
+^posterior circumflex humeral artery$|與腋神經同穿四邊孔。
+^radial artery$|腕部測脈搏處;通過解剖鼻煙盒,主要形成掌深弓。
+^ulnar artery$|主要形成掌淺弓;經 Guyon 管外側伴尺神經。
+^femoral artery$|腹股溝韌帶中點下方。股三角由外而內:神經、動脈、靜脈、空隙、淋巴(NAVEL)。過內收肌裂孔後為膕動脈。
+^popliteal artery$|膕窩最深的結構,股骨髁上骨折易受傷。
+^dorsalis pedis artery$|脛前動脈的延續;於伸拇趾長肌腱外側觸摸脈搏。
+^posterior tibial artery$|脈搏於內踝後方觸摸。踝管由前而後:Tom, Dick, And Very Nervous Harry。
+^inferior vena cava$|L5 由左右髂總靜脈匯合,T8 穿橫膈。
+^superior vena cava$|由左右頭臂靜脈匯合(右第 1 肋軟骨後方),注入右心房。
+^azygos vein$|於 T4 高度跨過右肺根,注入上腔靜脈;為上下腔靜脈間側枝循環。
+^renal vein$|左腎靜脈較長,跨過主動脈前方,接收左睪丸(卵巢)與左腎上腺靜脈。
+^testicular vein$|左側注入左腎靜脈(直角)、右側直接入下腔靜脈;故精索靜脈曲張多見於左側。
+portal vein$|由脾靜脈與腸繫膜上靜脈於胰頸後方匯合。門脈高壓側枝:食道、臍周、直腸。
+^great saphenous vein$|走行於內踝前方、膝後內側,注入股靜脈;冠狀動脈繞道手術常用。
+^small saphenous vein$|走行於外踝後方,與腓腸神經伴行,注入膕靜脈。
+^cephalic vein$|走行於三角胸肌溝,注入腋靜脈。
+^median cubital vein$|最常用的抽血靜脈,以二頭肌腱膜與肱動脈相隔。
+^trunk of coronary artery$|左冠狀動脈分為前室間支(LAD)與迴旋支(LCx);右冠狀動脈多供應竇房結與房室結。
+anterior interventricular branch of coronary artery$|LAD 供應前室中隔 2/3、左心室前壁與心尖;最常阻塞的冠狀動脈。
+^posterior interventricular branch|決定冠狀動脈優勢:約 70–85% 由右冠狀動脈發出(右優勢)。
+^coronary sinus$|位於房室溝後部,注入右心房;收集心大、心中、心小靜脈。
+mitral valve$|左房室瓣,兩葉。聽診區:左第 5 肋間鎖骨中線(心尖)。
+tricuspid valve$|右房室瓣,三葉。聽診區:胸骨左緣下端。
+aortic valve$|聽診區:右第 2 肋間胸骨旁。冠狀動脈開口於左、右主動脈竇。
+pulmonary valve$|聽診區:左第 2 肋間胸骨旁。
+^wall of ventricle$|右心室構成心臟前(胸肋)面大部分;左心室構成心尖,壁厚約為右心室 3 倍。
+^wall of atrium$|左心房構成心底(後面),緊鄰食道;右心房構成右緣,含竇房結。
+^trachea$|始於 C6(環狀軟骨下緣),於胸骨角 T4–T5 分叉。
+^main bronchus|右主支氣管較寬、短、垂直,異物較易落入右側。
+^diaphragm$|裂孔:T8 下腔靜脈、T10 食道(與迷走神經)、T12 主動脈(與胸管、奇靜脈)。
+^esophagus$|始於 C6,T10 穿橫膈。狹窄處:起始部、主動脈弓、左主支氣管、橫膈裂孔。
+^stomach$|小彎:胃左、右動脈;大彎:胃網膜左、右動脈;胃底:胃短動脈(脾動脈分支)。
+^duodenum$|第一部後方有胃十二指腸動脈;第二部有大乳頭(膽總管與主胰管開口);第三部被腸繫膜上動脈跨過。
+^appendix$|McBurney 點:臍與右髂前上棘連線外 1/3 交點。由迴結腸動脈的闌尾動脈供應。
+^gallbladder$|膽囊動脈多來自肝右動脈,位於 Calot 三角(膽囊管、總肝管、肝下緣)。
+^cystic duct$|與總肝管匯合成膽總管。
+^caudate lobe of liver$|位於下腔靜脈與靜脈韌帶裂之間,獨立接受左右側血流。
+^parenchyma of pancreas$|^pancreas$|除胰尾外屬後腹膜器官。胰頭位於十二指腸 C 形彎;胰頭癌壓迫膽總管造成無痛性黃疸。
+^spleen$|位於左側第 9–11 肋,長軸沿第 10 肋。腹部鈍傷最常破裂的器官之一。
+^kidney$|T12–L3,右腎較低。腎門由前而後:腎靜脈、腎動脈、腎盂(VAP)。
+^ureter$|狹窄處:腎盂輸尿管交界、跨越髂血管處、進入膀胱處。子宮動脈/輸精管走在其上方(橋下流水)。
+^adrenal gland$|皮質三層 GFR:鹽皮質素、糖皮質素、雄性素;髓質分泌兒茶酚胺。三組動脈來自膈下、主動脈、腎動脈。
+^prostate$|移行區→良性增生;周邊區→癌症,可經直腸指診觸及。
+^testis$|淋巴回流至腰(主動脈旁)淋巴結,非腹股溝淋巴結。
+^thyroid cartilage$|前方形成喉結,位於 C4–C5。
+^cricoid cartilage$|唯一完整環狀的喉軟骨,位於 C6:喉→氣管、咽→食道交界。
+^median cricothyroid ligament$|緊急環甲膜切開術的位置。
+^pituitary gland$|位於蝶鞍內,視交叉在其上方;腺瘤壓迫造成雙顳側偏盲。前葉來自 Rathke 囊、後葉來自間腦。
+^optic nerve$|損傷→同側眼全盲;瞳孔直接光反射消失。經視神經管離開眼眶。
+^optic chiasm$|鼻側視網膜纖維交叉;壓迫→雙顳側偏盲。
+^optic tract$|損傷→對側同名半盲。
+oculomotor nerve( \(cn iii\))?$|支配上、下、內直肌、下斜肌、提上眼瞼肌;副交感支配瞳孔括約肌。麻痺:眼球向外下、眼瞼下垂、瞳孔放大。
+^trochlear nerve$|唯一由腦幹背側發出且交叉的腦神經,支配上斜肌。麻痺:下樓梯複視。
+^ophthalmic nerve$|經眶上裂。角膜反射的傳入支(傳出為 CN VII)。分支:額、淚腺、鼻睫神經。
+^ciliary ganglion$|CN III 副交感節後神經元所在,經睫狀短神經支配瞳孔括約肌與睫狀肌。
+^precentral gyrus$|初級運動皮質(Brodmann 4 區)。內側管下肢、外側管臉部。
+^postcentral gyrus$|初級體感覺皮質(Brodmann 3, 1, 2 區)。
+^inferior frontal gyrus$|優勢半球含 Broca 區(44、45 區);損傷→表達性失語。
+superior temporal gyrus$|優勢半球後部為 Wernicke 區(22 區);損傷→感受性失語。含初級聽覺皮質。
+^occipital lobe$|初級視覺皮質(17 區)位於距狀溝兩側。
+^hippocampus$|形成新的陳述性記憶;雙側損傷→順行性失憶。對缺氧敏感。
+^amygdala$|處理恐懼與情緒;雙側損傷→Klüver–Bucy 症候群。
+^internal capsule$|後肢含皮質脊髓徑;腔隙性梗塞→對側純運動性偏癱。膝部含皮質延髓徑。
+^thalamus$|感覺中繼站。VPL:身體感覺;VPM:臉部感覺;LGN:視覺;MGN:聽覺。
+^hypothalamus$|調控自主神經、內分泌、體溫、食慾、晝夜節律(視交叉上核)。
+^lateral geniculate body$|視覺中繼(Lateral = Light)。
+^medial geniculate body$|聽覺中繼(Medial = Music)。
+^cerebellum$|協調動作;半球損傷造成「同側」肢體失調,蚓部損傷造成軀幹失調。
+^midbrain$|含 CN III、IV 核、黑質、紅核。
+^pons$|相關腦神經 V、VI、VII、VIII。
+^medulla oblongata$|相關腦神經 IX、X、XII;含呼吸與心血管中樞;錐體交叉於其下端。
+^cerebral aqueduct$|連接第三與第四腦室;最窄,阻塞→非交通性水腦。
+^putamen$|與蒼白球合稱豆狀核;與尾狀核合稱紋狀體。高血壓性腦出血最常見處。
+^submandibular gland$|由 CN VII(鼓索)經頜下神經節支配;導管開口於舌繫帶旁,最常發生結石。
+^sublingual gland$|由 CN VII(鼓索)經頜下神經節支配。
+^tongue$|前 2/3:一般感覺 V3、味覺 VII;後 1/3:兩者皆 IX。運動 XII(腭舌肌除外,X)。
+^lacrimal gland$|副交感由 CN VII 經翼腭神經節支配。
+^flexor retinaculum of wrist$|腕隧道頂部。隧道內容:正中神經+屈指淺肌腱4、屈指深肌腱4、屈拇長肌腱1。
+^calcaneal tendon$|腓腸肌與比目魚肌共同腱;反射 S1–S2。
+^iliotibial tract$|闊筋膜外側增厚部分,止於脛骨外髁(Gerdy 結節)。
+^lens$|睫狀肌收縮→懸韌帶鬆弛→水晶體變凸(看近)。
+^cornea$|無血管;感覺由 V1 支配,屈光力最大。
+^lobe of thymus$|位於上縱膈與前縱膈,T 細胞成熟處,青春期後退化。
+^pineal body$|分泌褪黑激素;常鈣化,為影像中線標誌。
+^anterior cruciate ligament|起於脛骨髁間區前部,向後外上止於股骨外髁內側面。防止脛骨前移;前抽屜與 Lachman 試驗。
+^posterior cruciate ligament|起於脛骨髁間區後部,止於股骨內髁外側面。防止脛骨後移;儀表板撞擊傷常見。
+^medial meniscus|C 形,與內側副韌帶相連、活動度低,較外側半月板易撕裂。
+^lateral meniscus|近圓形,與外側副韌帶不相連,活動度較高。
+tibial collateral ligament$|抵抗外翻力,與內側半月板相連。「不幸三聯」:ACL、MCL、半月板。
+^fibular collateral ligament|抵抗內翻力,連至腓骨頭,與外側半月板之間隔著膕肌腱。
+^anterior talofibular ligament|踝內翻扭傷最先、最常受傷的韌帶。
+^plantar calcaneonavicular|支撐距骨頭與內側縱弓;鬆弛造成扁平足。
+^ligament of head of femur|內含閉孔動脈的小分支,成人供血有限。
+^sacrospinous ligament|與薦結節韌帶一起將坐骨切跡圍成坐骨大孔與小孔;陰部神經阻斷術的標誌(坐骨棘)。
+^inguinal ligament|腹外斜肌腱膜下緣,自髂前上棘至恥骨結節;構成腹股溝管底部。
+^ligamenta flava|連接相鄰椎板;腰椎穿刺時最後有突破感之一,之後進入硬腦膜外腔。
+^annular ligament of radius|環抱橈骨頭;幼兒牽拉肘即橈骨頭由此半脫位。
+^(conoid|trapezoid) ligament|喙鎖韌帶的一部分,為肩鎖關節最重要的穩定構造。
+^plantar aponeurosis|起於跟骨內側結節,支撐縱弓;發炎造成晨起第一步足跟痛。
+^olfactory nerve|純感覺。經篩板入顱;損傷造成嗅覺喪失。
+^trigeminal nerve|分支:V1 眶上裂、V2 圓孔、V3 卵圓孔。只有 V3 含運動纖維(咀嚼肌)。
+^maxillary nerve|純感覺,經圓孔。支配上頜牙齒、中臉部、鼻腔與腭。
+mandibular nerve|經卵圓孔。運動:咀嚼肌、鼓膜張肌、張腭帆肌、下頜舌骨肌、二腹肌前腹。
+^inferior alveolar nerve|由下頜孔進入下頜管,支配下頜牙齒;終末支為頦神經。下顎牙科麻醉的目標。
+^lingual nerve|舌前 2/3 一般感覺;鼓索加入後帶來味覺與副交感纖維。
+^chorda tympani|CN VII 分支:舌前 2/3 味覺,以及頜下腺、舌下腺的副交感節前纖維。
+^abducens nerve|支配外直肌。顱內走行長,顱內壓升高時常最先受影響;損傷造成眼球內斜。
+^facial nerve|內耳道進、莖乳孔出,穿過腮腺但不支配腮腺。周邊型麻痺:整側臉;中樞型:額頭保留。
+^vestibulocochlear nerve|經內耳道。聽神經瘤位於小腦橋腦角,可同時壓迫 CN VII。
+^glossopharyngeal nerve|經頸靜脈孔。舌後 1/3 感覺與味覺、頸動脈竇與體、莖突咽肌、腮腺(經耳神經節)。
+^vagus nerve|經頸靜脈孔。喉與咽肌、胸腹腔副交感至脾彎曲。左喉返神經繞主動脈弓,右側繞鎖骨下動脈。
+^accessory nerve|支配胸鎖乳突肌與斜方肌。於頸後三角表淺,易受手術傷害:聳肩無力。
+^hypoglossal nerve|經舌下神經管。下運動神經元損傷時,伸舌偏向「患側」。
+^cauda equina|L2 以下的腰薦神經根。馬尾症候群:鞍區麻木、大小便障礙,需緊急減壓。
+^spinal .*ganglion|感覺神經元細胞體所在(假單極神經元)。
+^anterior horn of spinal cord|下運動神經元細胞體所在;脊髓灰質炎侵犯處。
+brachial plexus$|順序:根(C5–T1)→幹→股→索→終支。上幹傷(C5–C6)=Erb 麻痺;下幹傷(C8–T1)=Klumpke 麻痺。
+^long thoracic nerve|C5–C7,支配前鋸肌;損傷造成翼狀肩胛。
+^axillary nerve|C5–C6,穿四邊孔。支配三角肌、小圓肌;肱骨外科頸骨折或肩關節前脫位時易傷。
+^musculocutaneous nerve|C5–C7,穿過喙肱肌。支配喙肱肌、肱二頭肌、肱肌;延續為前臂外側皮神經。
+^median nerve|C5–T1,穿旋前圓肌兩頭之間並經腕隧道。支配前臂屈肌大部、魚際肌與第1–2蚓狀肌。
+^anterior interosseous nerve|正中神經純運動分支:屈拇長肌、屈指深肌外側半、旋前方肌。損傷無法比出「OK」。
+^ulnar nerve|C8–T1,走行於內上髁後方與 Guyon 管。支配尺側屈腕肌、屈指深肌內側半與多數手內在肌。
+^radial nerve|C5–T1,走行於橈神經溝。支配所有上臂與前臂後側伸肌;損傷造成垂腕。
+^posterior interosseous nerve|橈神經深支穿過旋後肌後的延續,純運動為主;損傷無法伸指但腕仍可伸。
+^femoral nerve|L2–L4,於股三角位於動脈外側。支配股四頭肌、縫匠肌;感覺支為隱神經。
+^saphenous nerve|股神經最長的感覺支,走經內收肌管,支配小腿與足內側皮膚。
+^obturator nerve|L2–L4,經閉孔管。支配大腿內側群;骨盆淋巴結清除時易傷。
+^superior gluteal nerve|L4–S1,由梨狀肌上方出。支配臀中、小肌與闊筋膜張肌;損傷出現 Trendelenburg 徵象。
+^sciatic nerve|L4–S3,通常由梨狀肌下方出。臀部注射應打外上象限以避開。分為脛神經與腓總神經。
+^tibial nerve|L4–S3,支配小腿後側與足底肌;經踝管。損傷無法踮腳尖。
+^common fibular nerve|L4–S2,繞過腓骨頸,下肢最常受傷的神經;損傷造成垂足。
+^deep fibular nerve|支配小腿前側肌群;感覺僅第1–2趾間。
+^superficial fibular nerve|支配腓骨長、短肌;足背大部感覺。
+^pudendal nerve|S2–S4,由坐骨大孔出、繞坐骨棘、經坐骨小孔入。支配會陰與外括約肌。
+^external carotid artery|分支:甲狀腺上、咽升、舌、顏面、枕、耳後、上頜、顳淺動脈。
+^middle meningeal artery|上頜動脈分支,經棘孔入顱。翼點骨折破裂造成硬腦膜外血腫。
+^deep femoral artery|供應大腿後側與內側;分出旋股內、外側動脈與穿通動脈。
+^medial circumflex femoral artery|股骨頭主要血供;股骨頸骨折受損造成缺血性壞死。
+^cavernous sinus|內有 CN III、IV、V1、V2、VI 與內頸動脈;CN VI 最靠近動脈,最先受影響。
+^(upper|middle|lower) lobe \(|右肺三葉、左肺兩葉加小舌。肺門:右肺動脈在支氣管前方,左肺動脈在支氣管上方(RALS)。
+^thyroid gland|峽部位於第 2–4 氣管環前。喉返神經鄰近甲狀腺下動脈,手術時易傷。
+parathyroid gland$|上副甲狀腺來自第四咽囊,下副甲狀腺來自第三咽囊;多由甲狀腺下動脈供應。
+^parotid gland|顏面神經、下頜後靜脈、外頸動脈穿過其中。副交感來自 CN IX(耳神經節)。
+^parotid duct|橫過咬肌、穿頰肌,開口於上頜第二大臼齒對面。
+^sigmoid colon|有繫膜、可扭轉;憩室最常見處。
+^fundus of uterus|輸卵管開口以上的部分。足月妊娠時約達劍突;妊娠 20 週約在臍高度。
+^body of uterus|正常為前傾(相對陰道)、前屈(相對子宮頸)。前方隔膀胱子宮陷凹,後方為直腸子宮陷凹(Douglas 窩)。
+^posterior wall of uterus|腹膜覆蓋至陰道後穹窿,形成直腸子宮陷凹(Douglas 窩):女性直立時腹膜腔最低處。
+^horns of uterus|輸卵管、子宮圓韌帶、卵巢固有韌帶的附著處。
+^isthmus of uterus|妊娠後期拉長成子宮下段,為剖腹產常用切口處。
+^cervix of uterus|鱗狀—柱狀上皮交界(轉化區)是子宮頸癌好發處。主韌帶附著;子宮動脈在其外側約 1–2 cm 處跨過輸尿管上方。
+^external os of cervix|未產婦呈圓形,經產婦呈橫裂狀。
+^cervicovaginal junction|陰道圍繞子宮頸形成前、後、左右側穹窿;後穹窿最深,緊鄰 Douglas 窩,可經此穿刺。
+^ovary$|位於卵巢窩(髂外血管與輸尿管/髂內血管之間)。卵巢動脈來自主動脈;左卵巢靜脈入左腎靜脈,右側入下腔靜脈。淋巴至主動脈旁淋巴結。
+^isthmus of uterine tube|輸卵管靠近子宮的狹窄段,輸卵管結紮常用部位。
+^ampulla of uterine tube|最長最寬的一段;受精最常發生處,也是子宮外孕最常見部位。
+^fimbriae of uterine tube|開口於腹膜腔,最長的一條(卵巢繖)連到卵巢;感染可由此上行至腹膜腔。
+^female urinary bladder|(模型已壓扁成空虛狀態)位於子宮與陰道前方,沒有前列腺。女性尿道短(約 4 cm),較易上行性感染。
+^trigone of female|兩輸尿管口與尿道內口圍成,黏膜平滑;來自中胚層中腎管(後被內胚層上皮覆蓋)。
+^vagina$|前鄰膀胱與尿道,後鄰直腸與 Douglas 窩。上段淋巴至髂內、髂外,下段(處女膜以下)至腹股溝淺淋巴結。神經:下 1/5 由陰部神經支配。

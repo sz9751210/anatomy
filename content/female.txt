@@ -1,0 +1,25 @@
+# Human Reference Atlas 節點(可用 + 合併)|側別|中文|英文。@schematic 是程式產生的示意模型。
+VH_F_fundus_of_uterus||子宮底|Fundus of uterus
+VH_F_body_of_uterus||子宮體|Body of uterus
+VH_F_anterior_wall_of_uterus||子宮前壁|Anterior wall of uterus
+VH_F_posterior_wall_of_uterus||子宮後壁|Posterior wall of uterus
+VH_F_cornua||子宮角|Horns of uterus
+VH_F_lower_uterine_segment||子宮峽(子宮下段)|Isthmus of uterus (lower uterine segment)
+VH_F_cervix||子宮頸|Cervix of uterus
+VH_F_internal_cervical_os||子宮頸內口|Internal os of cervix
+VH_F_external_cervical_os||子宮頸外口|External os of cervix
+VH_F_cervicovaginal_junction||子宮頸陰道接合部|Cervicovaginal junction
+VH_F_abdominal_ostium_of_uterine_tube||輸卵管子宮口|Uterine ostium of uterine tube
+VH_F_left_ovary|l|卵巢|Ovary
+VH_F_right_ovary|r|卵巢|Ovary
+VH_F_isthmus_of_fallopian_tube_L|l|輸卵管峽部|Isthmus of uterine tube
+VH_F_isthmus_of_fallopian_tube_R|r|輸卵管峽部|Isthmus of uterine tube
+VH_F_ampulla_of_uterine_tube_L|l|輸卵管壺腹|Ampulla of uterine tube
+VH_F_ampulla_of_uterine_tube_R|r|輸卵管壺腹|Ampulla of uterine tube
+VH_F_uterine_tube_infundibulum_L|l|輸卵管漏斗|Infundibulum of uterine tube
+VH_F_uterine_tube_infundibulum_R|r|輸卵管漏斗|Infundibulum of uterine tube
+VH_F_fibria_of_uterine_tube_L|l|輸卵管繖|Fimbriae of uterine tube
+VH_F_fibria_of_uterine_tube_R|r|輸卵管繖|Fimbriae of uterine tube
+VH_F_fundus_of_urinary_bladder_dome+VH_F_fundus_of_urinary_bladder_base+VH_F_urinary_bladder_neck_smooth_muscle||女性膀胱|Female urinary bladder
+VH_F_trigone_of_urinary_bladder||女性膀胱三角|Trigone of female urinary bladder
+@schematic||陰道|Vagina

@@ -1,0 +1,6 @@
+node_modules/
+/dist/
+# raw model downloads; public/data/ is part of the project
+/data/
+.DS_Store
+.claude/settings.local.json

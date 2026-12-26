@@ -1,0 +1,77 @@
+# 筋膜線。概念由 Thomas W. Myers 提出;文字為本專案自行撰寫。
+# @id|中文|英文|顏色|證據(strong/partial/none/unrated)|視角 b 後 f 前 l 側|概念上的功能
+# 站點:側別(i 同側、c 對側)|中文|比對結構英文名稱的正規式
+@sbl|淺背線|Superficial back line|#e8a13a|strong|b|維持直立、對抗身體前彎;與踝蹠屈、伸髖、伸脊柱有關。
+i|足底腱膜與屈趾短肌|^(plantar aponeurosis|flexor digitorum brevis)$
+i|小腿三頭肌與跟腱|head of gastrocnemius$|^soleus$|^calcaneal tendon$
+i|膕旁肌|^(long head of biceps femoris|semitendinosus|semimembranosus)$
+i|薦結節韌帶|^sacrotuberous ligament$
+i|豎脊肌|^(iliocostalis|longissimus|spinalis)\b
+i|枕肌與額肌|^(occipitalis|frontalis)$
+@sfl|淺前線|Superficial front line|#5b9bf0|none|f|與淺背線前後平衡;與踝背屈、伸膝、屈軀幹有關。
+i|小腿前側肌群|^(tibialis anterior|extensor digitorum longus|extensor hallucis longus|fibularis tertius)$
+i|股四頭肌|^(rectus femoris|vastus (lateralis|medialis|intermedius))$
+i|腹直肌|^rectus abdominis$
+i|胸鎖乳突肌|^sternocleidomastoid$
+@ll|側線|Lateral line|#58c27d|partial|l|左右平衡、側彎與單腳站立時的穩定。
+i|腓骨長肌與短肌|^fibularis (longus|brevis)$
+i|髂脛束|^iliotibial tract$
+i|闊筋膜張肌與臀大肌|^(tensor fasciae latae|gluteus maximus)$
+i|腹斜肌|^(external|internal) oblique$
+i|肋間肌|^(external|internal) intercostal muscle$
+i|頭夾肌與胸鎖乳突肌|^(splenius capitis|sternocleidomastoid)$
+@spl|螺旋線|Spiral line|#c77be0|partial|b|繞行軀幹兩側,與旋轉及抗旋轉有關。
+i|頭夾肌與頸夾肌|^splenius (capitis|cervicis)$
+c|對側菱形肌|^rhomboid (major|minor)$
+c|對側前鋸肌|^serratus anterior$
+c|對側腹外斜肌|^external oblique$
+i|同側腹內斜肌|^internal oblique$
+i|闊筋膜張肌與髂脛束|^(tensor fasciae latae|iliotibial tract)$
+i|脛骨前肌|^tibialis anterior$
+i|腓骨長肌|^fibularis longus$
+i|股二頭肌|head of biceps femoris$
+i|薦結節韌帶|^sacrotuberous ligament$
+i|豎脊肌|^(iliocostalis|longissimus|spinalis)\b
+@dfl|深前線|Deep front line|#e0607e|unrated|f|深層支撐:足弓、骨盆底、髖屈肌、橫膈與頸部。
+i|小腿深後側肌群|^(tibialis posterior|flexor digitorum longus|flexor hallucis longus|popliteus)$
+i|內收肌群|^adductor (magnus|longus|brevis|minimus)$
+i|骨盆底|^(iliococcygeus|pubococcygeus|puborectalis|coccygeus)$
+i|髂腰肌與恥骨肌|^(psoas major|iliacus|pectineus)$
+i|橫膈|^diaphragm$
+i|頸前深層肌群|longus colli$|^longus capitis$|^scalenus
+i|舌骨肌群|hyoid$
+i|咀嚼肌|masseter$|^temporalis$|pterygoid$
+@bfl|後功能線|Back functional line|#f07f4f|strong|b|連接手臂與對側腿,常見於投擲、跑步與單腳硬舉。
+i|背闊肌|^latissimus dorsi$
+c|對側臀大肌|^gluteus maximus$
+c|對側股外側肌|^vastus lateralis$
+@ffl|前功能線|Front functional line|#4fc3d9|strong|f|連接手臂與對側內收肌,常見於踢球與揮擊。
+i|胸大肌下部|^(abdominal|sternocostal) part of pectoralis major$
+i|腹直肌|^rectus abdominis$
+i|恥骨聯合|^pubic symphysis$
+c|對側內收長肌|^adductor longus$
+@ifl|同側功能線|Ipsilateral functional line|#9ccc4f|unrated|l|連接手臂與同側腿,常見於划水與攀爬。
+i|背闊肌|^latissimus dorsi$
+i|腹外斜肌|^external oblique$
+i|縫匠肌|^sartorius$
+@sfal|淺前臂線|Superficial front arm line|#f2c14e|unrated|f|手臂前側的大範圍動作與抓握。
+i|胸大肌|part of pectoralis major$
+i|背闊肌|^latissimus dorsi$
+i|前臂屈肌群|^(flexor carpi radialis|palmaris longus|flexor digitorum (superficialis|profundus))$|head of flexor carpi ulnaris$
+i|屈肌支持帶(腕隧道)|^flexor retinaculum of wrist$
+@dfal|深前臂線|Deep front arm line|#7e8ff0|unrated|f|控制手臂角度與拇指側的穩定。
+i|胸小肌|^pectoralis minor$
+i|肱二頭肌|head of biceps brachii$
+i|旋前圓肌與旋後肌|pronator teres$|^supinator$
+i|橈側副韌帶|^radial collateral ligament of elbow$
+i|拇指側手部肌群|pollicis brevis$|^opponens pollicis$
+@sbal|淺背臂線|Superficial back arm line|#ef6f6c|unrated|b|手臂外展、伸腕與伸指。
+i|斜方肌|part of trapezius$
+i|三角肌|part of deltoid$
+i|前臂伸肌群|^extensor (carpi radialis (longus|brevis)|digitorum|digiti minimi|carpi ulnaris)$
+@dbal|深背臂線|Deep back arm line|#53b7a8|unrated|b|肩胛與旋轉肌袖的穩定、伸肘支撐。
+i|菱形肌與提肩胛肌|^(rhomboid (major|minor)|levator scapulae)$
+i|旋轉肌袖|^(supraspinatus|infraspinatus muscle|teres minor|subscapularis)$
+i|肱三頭肌|head of triceps brachii$
+i|尺側副韌帶|^ulnar collateral ligament of elbow$
+i|小指側手部肌群|digiti minimi( brevis)? of hand$

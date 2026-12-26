@@ -1,0 +1,141 @@
+# 比對關鍵字(英文,; 分隔)|中文|英文|層次1淺-3深|起點|止點|神經|動作
+temporalis|顳肌|Temporalis|1|顳窩、顳筋膜|下頜骨冠狀突與下頜枝前緣|下頜神經(CN V3)|上提下頜(閉口);後部纖維後縮下頜
+masseter|咬肌|Masseter|1|顴弓|下頜枝與下頜角外側面|下頜神經(CN V3)|上提下頜(閉口)、前突
+lateral pterygoid|翼外肌|Lateral pterygoid|3|蝶骨大翼顳下面、翼突外側板外側面|下頜頸翼肌窩、顳頜關節盤與關節囊|下頜神經(CN V3)|前突下頜、張口;單側使下頜偏向對側
+medial pterygoid|翼內肌|Medial pterygoid|3|翼突外側板內側面、上頜結節|下頜角內側面|下頜神經(CN V3)|上提下頜、前突
+buccinator|頰肌|Buccinator|2|上下頜骨齒槽突、翼下頜縫|口輪匝肌與口角|顏面神經(CN VII)頰支|壓頰貼齒,協助咀嚼與吹氣
+orbicularis oculi|眼輪匝肌|Orbicularis oculi|1|眼眶內緣、內側眼瞼韌帶、淚骨|眼周皮膚、眼瞼板|顏面神經(CN VII)|閉眼
+platysma|頸闊肌|Platysma|1|胸大肌與三角肌上部筋膜|下頜骨下緣、下臉部皮膚|顏面神經(CN VII)頸支|下拉口角與下頜、繃緊頸部皮膚
+sternocleidomastoid|胸鎖乳突肌|Sternocleidomastoid|1|胸骨柄、鎖骨內側1/3|顳骨乳突、上項線|副神經(CN XI);C2–C3 感覺|單側:頭側屈向同側、臉轉向對側;雙側:屈頸
+digastric|二腹肌|Digastric|2|前腹:下頜骨二腹肌窩;後腹:顳骨乳突切跡|中間腱(附著於舌骨)|前腹:下頜神經(CN V3);後腹:顏面神經(CN VII)|下拉下頜、上提舌骨
+mylohyoid|下頜舌骨肌|Mylohyoid|2|下頜骨下頜舌骨線|舌骨體、下頜舌骨縫|下頜神經(CN V3)下頜舌骨肌神經|上提口腔底與舌骨、下拉下頜
+stylohyoid$|莖突舌骨肌|Stylohyoid|2|顳骨莖突|舌骨體|顏面神經(CN VII)|上提並後拉舌骨
+geniohyoid|頦舌骨肌|Geniohyoid|3|下頜骨下頦棘|舌骨體|C1(經舌下神經 CN XII 走行)|前拉上提舌骨
+genioglossus|頦舌肌|Genioglossus|3|下頜骨上頦棘|舌背全長、舌骨體|舌下神經(CN XII)|伸舌;單側收縮使舌偏向對側
+hyoglossus|舌骨舌肌|Hyoglossus|3|舌骨體與大角|舌側面|舌下神經(CN XII)|下壓舌
+omohyoid|肩胛舌骨肌|Omohyoid|2|肩胛骨上緣(肩胛切跡旁)|舌骨體下緣|頸襻 (C1–C3)|下拉舌骨
+sternohyoid|胸骨舌骨肌|Sternohyoid|2|胸骨柄後面、鎖骨內側端|舌骨體下緣|頸襻 (C1–C3)|下拉舌骨
+sternothyroid|胸骨甲狀肌|Sternothyroid|3|胸骨柄後面、第1肋軟骨|甲狀軟骨斜線|頸襻 (C1–C3)|下拉喉部
+thyrohyoid$|甲狀舌骨肌|Thyrohyoid|3|甲狀軟骨斜線|舌骨大角|C1(經舌下神經 CN XII 走行)|下拉舌骨、上提喉部
+scalenus anterior|前斜角肌|Scalenus anterior|3|C3–C6 橫突前結節|第1肋前斜角肌結節|頸神經前枝 (C4–C6)|上提第1肋、側屈頸部
+scalenus medius|中斜角肌|Scalenus medius|3|C2–C7 橫突後結節|第1肋(鎖骨下動脈溝後方)|頸神經前枝 (C3–C8)|上提第1肋、側屈頸部
+scalenus posterior|後斜角肌|Scalenus posterior|3|C4–C6 橫突後結節|第2肋|頸神經前枝 (C6–C8)|上提第2肋、側屈頸部
+superior rectus|上直肌|Superior rectus|3|總腱環|鞏膜上部(赤道前)|動眼神經(CN III)上支|眼球上轉(兼內收、內旋)
+inferior rectus|下直肌|Inferior rectus|3|總腱環|鞏膜下部(赤道前)|動眼神經(CN III)下支|眼球下轉(兼內收、外旋)
+medial rectus|內直肌|Medial rectus|3|總腱環|鞏膜內側(赤道前)|動眼神經(CN III)下支|眼球內收
+lateral rectus|外直肌|Lateral rectus|3|總腱環|鞏膜外側(赤道前)|外旋神經(CN VI)|眼球外展
+superior oblique$|上斜肌|Superior oblique|3|蝶骨體(視神經管上內方)|經滑車轉折後止於鞏膜後上外側|滑車神經(CN IV)|內旋、下轉、外展
+inferior oblique$|下斜肌|Inferior oblique|3|眼眶底前內側(上頜骨)|鞏膜後下外側|動眼神經(CN III)下支|外旋、上轉、外展
+levator palpebrae superioris|提上眼瞼肌|Levator palpebrae superioris|3|蝶骨小翼(總腱環上方)|上眼瞼板與皮膚|動眼神經(CN III)上支|上提上眼瞼
+cricothyroid|環甲肌|Cricothyroid|2|環狀軟骨前外側|甲狀軟骨下緣與下角|迷走神經(CN X)上喉神經外支|拉緊聲韌帶(提高音調)
+posterior crico-arytenoid|環杓後肌|Posterior cricoarytenoid|3|環狀軟骨板後面|杓狀軟骨肌突|迷走神經(CN X)喉返神經|外展聲帶——唯一打開聲門裂的肌肉
+lateral crico-arytenoid|環杓側肌|Lateral cricoarytenoid|3|環狀軟骨弓上緣|杓狀軟骨肌突|迷走神經(CN X)喉返神經|內收聲帶(關閉聲門)
+stylopharyngeus|莖突咽肌|Stylopharyngeus|3|顳骨莖突|咽壁、甲狀軟骨後緣|舌咽神經(CN IX)|上提咽喉——舌咽神經唯一支配的肌肉
+tensor veli palatini|張腭帆肌|Tensor veli palatini|3|翼突舟狀窩、蝶骨棘、耳咽管軟骨|繞過翼鉤止於腭腱膜|下頜神經(CN V3)|拉緊軟腭、打開耳咽管
+levator veli palatini|提腭帆肌|Levator veli palatini|3|顳骨岩部、耳咽管軟骨|腭腱膜|迷走神經(CN X)咽叢|上提軟腭
+trapezius|斜方肌|Trapezius|1|上項線、枕外隆凸、項韌帶、C7–T12 棘突|鎖骨外側1/3、肩峰、肩胛棘|副神經(CN XI);C3–C4 感覺|上部上提、中部後縮、下部下壓肩胛骨;上下部合力上旋
+latissimus dorsi|背闊肌|Latissimus dorsi|1|T7–L5 棘突、胸腰筋膜、髂嵴、第9–12肋|肱骨結節間溝底|胸背神經 (C6–C8)|肩關節伸展、內收、內旋
+levator scapulae|提肩胛肌|Levator scapulae|2|C1–C4 橫突|肩胛骨上角與內側緣上部|肩胛背神經 (C5) 與 C3–C4|上提肩胛骨、下旋關節盂
+rhomboid major|大菱形肌|Rhomboid major|2|T2–T5 棘突|肩胛骨內側緣(肩胛棘以下)|肩胛背神經 (C4–C5)|後縮並下旋肩胛骨
+rhomboid minor|小菱形肌|Rhomboid minor|2|項韌帶下部、C7–T1 棘突|肩胛棘內側端|肩胛背神經 (C4–C5)|後縮並下旋肩胛骨
+serratus posterior superior|上後鋸肌|Serratus posterior superior|2|項韌帶、C7–T3 棘突|第2–5肋上緣|第2–5肋間神經|上提肋骨
+serratus posterior inferior|下後鋸肌|Serratus posterior inferior|2|T11–L2 棘突|第9–12肋下緣|T9–T12 前枝|下拉肋骨
+splenius capitis|頭夾肌|Splenius capitis|2|項韌帶、C7–T4 棘突|乳突、上項線外側1/3|頸神經後枝|雙側伸頭;單側轉向同側
+iliocostalis;longissimus;^spinalis|豎脊肌|Erector spinae|3|薦骨、髂嵴、腰椎棘突(共同腱)|肋骨、橫突、棘突、顱骨(由外而內:髂肋肌、最長肌、棘肌)|脊神經後枝|雙側伸展脊柱;單側側屈
+quadratus lumborum|腰方肌|Quadratus lumborum|3|髂嵴、髂腰韌帶|第12肋、L1–L4 橫突|T12–L4 前枝|側屈軀幹、固定第12肋
+obliquus capitis inferior|頭下斜肌|Obliquus capitis inferior|3|樞椎(C2)棘突|寰椎(C1)橫突|枕下神經 (C1 後枝)|使臉轉向同側
+serratus anterior|前鋸肌|Serratus anterior|2|第1–8(9)肋外側面|肩胛骨內側緣肋面|長胸神經 (C5–C7)|前突並上旋肩胛骨;受損造成翼狀肩胛
+pectoralis major|胸大肌|Pectoralis major|1|鎖骨內側半、胸骨、第1–6肋軟骨、腹外斜肌腱膜|肱骨結節間溝外側唇(大結節嵴)|胸內側與胸外側神經 (C5–T1)|肩關節內收、內旋;鎖骨部屈曲
+pectoralis minor|胸小肌|Pectoralis minor|2|第3–5肋|肩胛骨喙突|胸內側神經 (C8–T1)|前拉下壓肩胛骨
+subclavius|鎖骨下肌|Subclavius|3|第1肋與其軟骨交界|鎖骨中1/3下面|鎖骨下肌神經 (C5–C6)|固定並下壓鎖骨
+external intercostal|肋間外肌|External intercostal|2|上位肋骨下緣|下位肋骨上緣(纖維走向前下)|肋間神經|上提肋骨(吸氣)
+^internal intercostal|肋間內肌|Internal intercostal|3|下位肋骨上緣|上位肋骨下緣(纖維走向後下)|肋間神經|下拉肋骨(用力呼氣)
+diaphragm|橫膈|Diaphragm|3|劍突、第7–12肋與肋軟骨、L1–L3 椎體(左右腳)|中央腱|膈神經 (C3–C5)|主要吸氣肌;收縮時下降
+external oblique|腹外斜肌|External oblique|1|第5–12肋外側面|白線、恥骨結節、髂嵴前半|T7–T12 前枝|屈曲軀幹、轉向對側、增加腹壓
+internal oblique|腹內斜肌|Internal oblique|2|胸腰筋膜、髂嵴前2/3、腹股溝韌帶外側|第10–12肋、白線、聯合腱|T7–T12 前枝與 L1|屈曲軀幹、轉向同側;形成提睪肌
+transversus abdominis|腹橫肌|Transversus abdominis|3|第7–12肋軟骨、胸腰筋膜、髂嵴、腹股溝韌帶|白線、聯合腱|T7–T12 前枝與 L1|壓迫腹腔內臟
+rectus abdominis|腹直肌|Rectus abdominis|2|恥骨聯合、恥骨嵴|劍突、第5–7肋軟骨|T7–T12 前枝|屈曲軀幹
+deltoid$|三角肌|Deltoid|1|鎖骨外側1/3、肩峰、肩胛棘|肱骨三角肌粗隆|腋神經 (C5–C6)|外展肩關節(15°後);前部屈曲內旋、後部伸展外旋
+supraspinatus|棘上肌|Supraspinatus|2|肩胛骨棘上窩|肱骨大結節上面|肩胛上神經 (C5–C6)|啟動外展(0–15°);旋轉肌袖
+infraspinatus|棘下肌|Infraspinatus|2|肩胛骨棘下窩|肱骨大結節中面|肩胛上神經 (C5–C6)|外旋肩關節;旋轉肌袖
+teres minor|小圓肌|Teres minor|2|肩胛骨外側緣中部|肱骨大結節下面|腋神經 (C5–C6)|外旋肩關節;旋轉肌袖
+teres major|大圓肌|Teres major|2|肩胛骨下角背面|肱骨結節間溝內側唇(小結節嵴)|下肩胛下神經 (C5–C6)|內收、內旋肩關節
+subscapularis|肩胛下肌|Subscapularis|3|肩胛下窩|肱骨小結節|上、下肩胛下神經 (C5–C6)|內旋肩關節;旋轉肌袖
+biceps brachii|肱二頭肌|Biceps brachii|1|長頭:肩胛骨盂上結節;短頭:喙突|橈骨粗隆、二頭肌腱膜|肌皮神經 (C5–C6)|前臂旋後、屈肘
+coracobrachialis|喙肱肌|Coracobrachialis|2|肩胛骨喙突|肱骨內側面中1/3|肌皮神經 (C5–C7)|屈曲、內收肩關節
+^brachialis|肱肌|Brachialis|2|肱骨前面遠側半|尺骨冠狀突與尺骨粗隆|肌皮神經 (C5–C6)|屈肘(主要屈肌)
+triceps brachii|肱三頭肌|Triceps brachii|1|長頭:盂下結節;外側頭:橈神經溝上方;內側頭:橈神經溝下方|尺骨鷹嘴|橈神經 (C6–C8)|伸肘;長頭協助伸肩
+anconeus|肘肌|Anconeus|2|肱骨外上髁|鷹嘴外側面|橈神經 (C7–T1)|協助伸肘
+pronator teres|旋前圓肌|Pronator teres|1|肱骨內上髁、尺骨冠狀突|橈骨外側面中段|正中神經 (C6–C7)|前臂旋前、屈肘
+flexor carpi radialis|橈側屈腕肌|Flexor carpi radialis|1|肱骨內上髁|第2(3)掌骨底|正中神經 (C6–C7)|屈腕、外展腕
+palmaris longus|掌長肌|Palmaris longus|1|肱骨內上髁|屈肌支持帶、掌腱膜|正中神經 (C7–C8)|屈腕、繃緊掌腱膜
+flexor carpi ulnaris|尺側屈腕肌|Flexor carpi ulnaris|1|肱骨內上髁、鷹嘴與尺骨後緣|豆狀骨、鉤骨鉤、第5掌骨|尺神經 (C7–T1)|屈腕、內收腕
+flexor digitorum superficialis|屈指淺肌|Flexor digitorum superficialis|2|肱骨內上髁、尺骨冠狀突、橈骨前緣|第2–5指中節指骨|正中神經 (C7–T1)|屈近端指間關節(PIP)
+flexor digitorum profundus|屈指深肌|Flexor digitorum profundus|3|尺骨前內側面、骨間膜|第2–5指遠節指骨底|外側半(食中指):正中神經之前骨間神經;內側半(無名指小指):尺神經|屈遠端指間關節(DIP)
+flexor pollicis longus|屈拇長肌|Flexor pollicis longus|3|橈骨前面、骨間膜|拇指遠節指骨底|正中神經之前骨間神經 (C8–T1)|屈拇指指間關節
+pronator quadratus|旋前方肌|Pronator quadratus|3|尺骨遠端前面|橈骨遠端前面|正中神經之前骨間神經 (C8–T1)|前臂旋前(主要)
+brachioradialis|肱橈肌|Brachioradialis|1|肱骨外上髁上嵴|橈骨莖突|橈神經 (C5–C6)|中立位屈肘
+extensor carpi radialis longus|橈側伸腕長肌|Extensor carpi radialis longus|1|肱骨外上髁上嵴|第2掌骨底|橈神經 (C6–C7)|伸腕、外展腕
+extensor carpi radialis brevis|橈側伸腕短肌|Extensor carpi radialis brevis|1|肱骨外上髁|第3掌骨底|橈神經深支 (C7–C8)|伸腕、外展腕;網球肘最常受累
+extensor digitorum$|伸指肌|Extensor digitorum|1|肱骨外上髁|第2–5指伸肌腱膜擴張部|橈神經之後骨間神經 (C7–C8)|伸掌指關節與指間關節
+extensor digiti minimi|伸小指肌|Extensor digiti minimi|1|肱骨外上髁|小指伸肌腱膜擴張部|橈神經之後骨間神經 (C7–C8)|伸小指
+extensor carpi ulnaris|尺側伸腕肌|Extensor carpi ulnaris|1|肱骨外上髁、尺骨後緣|第5掌骨底|橈神經之後骨間神經 (C7–C8)|伸腕、內收腕
+supinator|旋後肌|Supinator|3|肱骨外上髁、尺骨旋後肌嵴|橈骨近側1/3|橈神經深支 (C6–C7)|前臂旋後
+abductor pollicis longus|外展拇長肌|Abductor pollicis longus|3|橈骨、尺骨後面、骨間膜|第1掌骨底|橈神經之後骨間神經 (C7–C8)|外展拇指;解剖鼻煙盒外側界
+extensor pollicis brevis|伸拇短肌|Extensor pollicis brevis|3|橈骨後面、骨間膜|拇指近節指骨底|橈神經之後骨間神經 (C7–C8)|伸拇指掌指關節;鼻煙盒外側界
+extensor pollicis longus|伸拇長肌|Extensor pollicis longus|3|尺骨後面、骨間膜|拇指遠節指骨底|橈神經之後骨間神經 (C7–C8)|伸拇指指間關節;鼻煙盒內側界
+extensor indicis|伸食指肌|Extensor indicis|3|尺骨後面、骨間膜|食指伸肌腱膜擴張部|橈神經之後骨間神經 (C7–C8)|伸食指
+abductor pollicis brevis|外展拇短肌|Abductor pollicis brevis|1|屈肌支持帶、舟狀骨、大多角骨|拇指近節指骨底外側|正中神經返支 (C8–T1)|外展拇指
+opponens pollicis|拇指對掌肌|Opponens pollicis|2|屈肌支持帶、大多角骨|第1掌骨外側|正中神經返支 (C8–T1)|拇指對掌
+adductor pollicis|內收拇肌|Adductor pollicis|3|斜頭:第2–3掌骨底、頭狀骨;橫頭:第3掌骨體|拇指近節指骨底內側|尺神經深支 (C8–T1)|內收拇指(Froment 徵象檢查)
+abductor digiti minimi of hand|外展小指肌(手)|Abductor digiti minimi (hand)|1|豆狀骨|小指近節指骨底內側|尺神經深支 (C8–T1)|外展小指
+lumbricals of hand|蚓狀肌(手)|Lumbricals (hand)|2|屈指深肌腱|第2–5指伸肌腱膜擴張部|第1–2:正中神經;第3–4:尺神經深支|屈掌指關節、伸指間關節
+dorsal interossei of hand|背側骨間肌(手)|Dorsal interossei (hand)|3|相鄰掌骨兩側|第2–4指近節指骨底與伸肌腱膜|尺神經深支 (C8–T1)|手指外展(DAB)
+palmar interossei of hand|掌側骨間肌(手)|Palmar interossei (hand)|3|第2、4、5掌骨|同指近節指骨底與伸肌腱膜|尺神經深支 (C8–T1)|手指內收(PAD)
+psoas major|腰大肌|Psoas major|3|T12–L5 椎體、椎間盤與橫突|股骨小轉子|L1–L3 前枝|屈髖(與髂肌合稱髂腰肌,最強屈髖肌)
+iliacus|髂肌|Iliacus|3|髂窩|股骨小轉子|股神經 (L2–L3)|屈髖
+gluteus maximus|臀大肌|Gluteus maximus|1|髂骨臀後線後方、薦骨、尾骨、薦結節韌帶|髂脛束、股骨臀肌粗隆|臀下神經 (L5–S2)|伸髖、外旋;由坐起立、上樓梯
+gluteus medius|臀中肌|Gluteus medius|2|髂骨外面(臀前線與臀後線之間)|股骨大轉子外側面|臀上神經 (L4–S1)|外展、內旋髖關節;單腳站立穩定骨盆
+gluteus minimus|臀小肌|Gluteus minimus|3|髂骨外面(臀前線與臀下線之間)|股骨大轉子前面|臀上神經 (L4–S1)|外展、內旋髖關節
+tensor fasciae latae|闊筋膜張肌|Tensor fasciae latae|1|髂前上棘、髂嵴前部|髂脛束(至脛骨外髁)|臀上神經 (L4–S1)|屈曲、外展、內旋髖;穩定伸直的膝
+piriformis|梨狀肌|Piriformis|3|薦骨前面|股骨大轉子|梨狀肌神經 (S1–S2)|外旋伸直的髖;臀部重要標誌
+obturator internus|閉孔內肌|Obturator internus|3|閉孔膜內面及周圍骨面|股骨大轉子內側面|閉孔內肌神經 (L5–S1)|外旋伸直的髖
+obturator externus|閉孔外肌|Obturator externus|3|閉孔膜外面及周圍骨面|股骨轉子窩|閉孔神經 (L3–L4)|外旋大腿
+quadratus femoris|股方肌|Quadratus femoris|3|坐骨結節外側緣|股骨方形肌結節、轉子間嵴|股方肌神經 (L5–S1)|外旋大腿
+sartorius|縫匠肌|Sartorius|1|髂前上棘|脛骨內側面上部(鵝足)|股神經 (L2–L3)|屈、外展、外旋髖,屈膝
+rectus femoris|股直肌|Rectus femoris|1|髂前下棘、髖臼上方|髕骨底→髕韌帶→脛骨粗隆|股神經 (L2–L4)|伸膝、屈髖(四頭肌唯一跨髖者)
+vastus lateralis|股外側肌|Vastus lateralis|2|股骨大轉子、粗線外側唇|髕骨→髕韌帶→脛骨粗隆|股神經 (L2–L4)|伸膝
+vastus medialis|股內側肌|Vastus medialis|2|轉子間線、粗線內側唇|髕骨→髕韌帶→脛骨粗隆|股神經 (L2–L4)|伸膝、穩定髕骨
+vastus intermedius|股中間肌|Vastus intermedius|3|股骨體前外側面|髕骨→髕韌帶→脛骨粗隆|股神經 (L2–L4)|伸膝
+pectineus|恥骨肌|Pectineus|2|恥骨上枝|股骨恥骨肌線|股神經 (L2–L3)(有時加閉孔神經)|內收、屈曲髖
+adductor longus|內收長肌|Adductor longus|1|恥骨體(恥骨嵴下方)|股骨粗線中1/3|閉孔神經前支 (L2–L4)|內收大腿
+adductor brevis|內收短肌|Adductor brevis|2|恥骨體與恥骨下枝|恥骨肌線、粗線上部|閉孔神經 (L2–L4)|內收大腿
+adductor magnus|內收大肌|Adductor magnus|3|內收部:恥骨下枝、坐骨枝;膕旁部:坐骨結節|內收部:粗線;膕旁部:內收肌結節|內收部:閉孔神經;膕旁部:坐骨神經脛神經部|內收大腿;膕旁部伸髖
+gracilis|股薄肌|Gracilis|1|恥骨體與恥骨下枝|脛骨內側面上部(鵝足)|閉孔神經前支 (L2–L3)|內收大腿、屈膝
+long head of biceps femoris|股二頭肌長頭|Biceps femoris, long head|1|坐骨結節|腓骨頭|坐骨神經脛神經部 (L5–S2)|屈膝、外旋小腿、伸髖
+short head of biceps femoris|股二頭肌短頭|Biceps femoris, short head|2|股骨粗線、外側髁上線|腓骨頭|坐骨神經腓總神經部 (L5–S2)|屈膝(膕旁肌中不跨髖者)
+semitendinosus|半腱肌|Semitendinosus|1|坐骨結節|脛骨內側面上部(鵝足)|坐骨神經脛神經部 (L5–S2)|屈膝、內旋小腿、伸髖
+semimembranosus|半膜肌|Semimembranosus|2|坐骨結節|脛骨內髁後部|坐骨神經脛神經部 (L5–S2)|屈膝、內旋小腿、伸髖
+gastrocnemius|腓腸肌|Gastrocnemius|1|內側頭:股骨內髁上方;外側頭:股骨外髁外側面|經跟腱止於跟骨|脛神經 (S1–S2)|足蹠屈、屈膝
+soleus|比目魚肌|Soleus|2|腓骨頭、脛骨比目魚肌線|經跟腱止於跟骨|脛神經 (S1–S2)|足蹠屈;靜脈回流幫浦
+plantaris|蹠肌|Plantaris|2|股骨外側髁上線下端|經跟腱或直接止於跟骨|脛神經 (S1–S2)|微弱協助蹠屈
+popliteus|膕肌|Popliteus|3|股骨外髁外側面、外側半月板|脛骨後面(比目魚肌線上方)|脛神經 (L4–S1)|解鎖膝關節
+tibialis anterior|脛骨前肌|Tibialis anterior|1|脛骨外髁與外側面上半|內側楔狀骨、第1蹠骨底|深腓神經 (L4–L5)|足背屈、內翻
+extensor hallucis longus|伸拇趾長肌|Extensor hallucis longus|2|腓骨前面中部、骨間膜|大拇趾遠節趾骨底|深腓神經 (L5–S1)|伸大拇趾、足背屈
+extensor digitorum longus|伸趾長肌|Extensor digitorum longus|1|脛骨外髁、腓骨前面上部|第2–5趾中節與遠節趾骨|深腓神經 (L5–S1)|伸第2–5趾、足背屈
+fibularis tertius|第三腓骨肌|Fibularis tertius|2|腓骨前面下1/3|第5蹠骨底背面|深腓神經 (L5–S1)|足背屈、協助外翻
+fibularis longus|腓骨長肌|Fibularis longus|1|腓骨頭與外側面上2/3|第1蹠骨底、內側楔狀骨(經足底)|淺腓神經 (L5–S2)|足外翻、蹠屈;支撐足橫弓
+fibularis brevis|腓骨短肌|Fibularis brevis|2|腓骨外側面下2/3|第5蹠骨粗隆|淺腓神經 (L5–S2)|足外翻、蹠屈
+tibialis posterior|脛骨後肌|Tibialis posterior|3|骨間膜、脛骨與腓骨後面|舟狀骨粗隆、楔狀骨、骰骨、第2–4蹠骨底|脛神經 (L4–L5)|足蹠屈、內翻;支撐內側縱弓
+flexor digitorum longus|屈趾長肌|Flexor digitorum longus|3|脛骨後面內側|第2–5趾遠節趾骨底|脛神經 (S2–S3)|屈第2–5趾、蹠屈
+flexor hallucis longus|屈拇趾長肌|Flexor hallucis longus|3|腓骨後面下2/3|大拇趾遠節趾骨底|脛神經 (S2–S3)|屈大拇趾(推蹬期)
+abductor hallucis|外展拇趾肌|Abductor hallucis|1|跟骨結節內側突|大拇趾近節趾骨底內側|足底內側神經 (S1–S3)|外展、屈大拇趾
+flexor digitorum brevis|屈趾短肌|Flexor digitorum brevis|1|跟骨結節內側突、足底腱膜|第2–5趾中節趾骨|足底內側神經 (S1–S3)|屈第2–5趾
+flexor accessorius|足底方肌|Quadratus plantae|2|跟骨內側面與外側緣|屈趾長肌腱外側緣|足底外側神經 (S1–S3)|矯正屈趾長肌拉力方向
+adductor hallucis|內收拇趾肌|Adductor hallucis|3|斜頭:第2–4蹠骨底;橫頭:第3–5蹠趾關節韌帶|大拇趾近節趾骨底外側|足底外側神經深支 (S2–S3)|內收大拇趾、支撐足橫弓
+iliococcygeus;pubococcygeus;puborectalis|提肛肌|Levator ani|3|恥骨體、提肛肌腱弓、坐骨棘|會陰體、尾骨、肛尾韌帶|提肛肌神經 (S4) 與陰部神經|支撐骨盆內臟、維持禁便
+orbicularis oris|口輪匝肌|Orbicularis oris|1|上下頜骨內側、口角軸|唇部皮膚與黏膜|顏面神經(CN VII)頰支與下頜緣支|閉唇、噘嘴
+frontalis|額肌|Frontalis|1|帽狀腱膜|眉部皮膚|顏面神經(CN VII)顳支|揚眉、皺額
+zygomaticus major|顴大肌|Zygomaticus major|1|顴骨外側面|口角|顏面神經(CN VII)|將口角拉向外上(微笑)
+multifidus|多裂肌|Multifidus|3|薦骨、腰椎乳突、胸椎橫突、C4–C7 關節突|上方 2–4 節椎骨的棘突|脊神經後枝|穩定脊柱、伸展並轉向對側
+dorsal interossei of foot|背側骨間肌(足)|Dorsal interossei (foot)|3|相鄰蹠骨兩側|第2–4趾近節趾骨底與伸肌腱膜|足底外側神經 (S2–S3)|足趾外展(DAB)

@@ -1,0 +1,27 @@
+{
+  "name": "open-anatomy-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "data": "node scripts/build-data.mjs && node scripts/training.mjs",
+    "fetch-supplement": "node scripts/fetch-supplement.mjs",
+    "fetch-female": "node scripts/fetch-female.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test",
+    "training": "node scripts/training.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "meshoptimizer": "^1.3.0",
+    "vite": "^8.4.5"
+  }
+}

@@ -1,0 +1,170 @@
+# 訓練動作。
+# @target 英文|中文|正規式:比肌肉卡更細的部位,或肌肉卡沒有的肌群
+# @alias 正規式|目標英文:小肌肉歸到最接近的訓練目標
+# @set 名稱=目標;目標
+# 動作:代號|中文|英文|面向|部位|器材|難度1-3|主要肌肉|協同肌肉|筋膜線|做法|注意
+# 面向:sag 矢狀面、fro 額狀面、tra 水平面;ae 抗伸展、ax 抗屈曲、af 抗側屈、ar 抗旋轉;mob 伸展與活動度
+@target Upper trapezius|斜方肌上部|^descending part of trapezius
+@target Middle trapezius|斜方肌中部|^transverse part of trapezius
+@target Lower trapezius|斜方肌下部|^ascending part of trapezius
+@target Anterior deltoid|三角肌前部|^clavicular part of deltoid
+@target Middle deltoid|三角肌中部|^acromial part of deltoid
+@target Posterior deltoid|三角肌後部|^spinal part of deltoid
+@target Upper pectoralis major|胸大肌上部|^clavicular part of pectoralis
+@target Lower pectoralis major|胸大肌中下部|^(sternocostal|abdominal) part of pectoralis
+@target Deep neck flexors|頸前深層屈肌|longus colli$|^longus capitis|^rectus capitis (anterior|lateralis)
+@target Suboccipitals|枕下肌群|^rectus capitis posterior|^obliquus capitis
+@alias semispinalis|rotator$|interspinal|intertransvers|Multifidus
+@alias ^splenius cervicis|Splenius capitis
+@alias ^gemellus|Obturator internus
+@alias ^adductor minimus|Adductor magnus
+@alias flexor hallucis brevis$|of foot$|^extensor (digitorum|hallucis) brevis$|Flexor digitorum brevis
+@alias flexor pollicis brevis$|Opponens pollicis
+@alias digiti minimi( brevis)? of hand$|Abductor digiti minimi (hand)
+@alias ^pyramidalis|Rectus abdominis
+@alias innermost intercostal|transversus thoracis|levatores costarum|External intercostal
+@alias ^coccygeus|Levator ani
+@set HAM=Biceps femoris, long head;Semitendinosus;Semimembranosus
+@set QUAD=Rectus femoris;Vastus lateralis;Vastus medialis;Vastus intermedius
+@set ADD=Adductor longus;Adductor brevis;Adductor magnus
+@set CUFF=Supraspinatus;Infraspinatus;Teres minor;Subscapularis
+@set OBL=External oblique;Internal oblique
+@set GRIP=Flexor digitorum superficialis;Flexor digitorum profundus;Flexor pollicis longus
+@set WFLEX=Flexor carpi radialis;Palmaris longus;Flexor carpi ulnaris
+@set WEXT=Extensor carpi radialis longus;Extensor carpi radialis brevis;Extensor carpi ulnaris;Extensor digitorum
+@set FOOT=Abductor hallucis;Flexor digitorum brevis;Quadratus plantae;Adductor hallucis
+@set FIB=Fibularis longus;Fibularis brevis
+@set SCAL=Scalenus anterior;Scalenus medius;Scalenus posterior
+@set HIPER=Piriformis;Obturator internus;Obturator externus;Quadratus femoris
+@set RHOM=Rhomboid major;Rhomboid minor
+@set PEC=Upper pectoralis major;Lower pectoralis major
+
+# 下肢:矢狀面
+goblet-squat|高腳杯深蹲|Goblet squat|sag|LL|啞鈴,壺鈴|1|QUAD;Gluteus maximus|ADD;Erector spinae;Soleus|sfl|雙手把重量抱在胸前,雙腳與肩同寬。髖與膝同時彎曲往下坐,腳掌踩穩再站起。|膝蓋朝腳尖方向移動;無法保持背部中立時先減少深度。
+back-squat|槓鈴背蹲舉|Barbell back squat|sag|LL|槓鈴|3|QUAD;Gluteus maximus|ADD;Erector spinae;Soleus|sbl,sfl|槓放在上背,吸氣撐緊腹部後下蹲,起立時髖與肩同步上升。|使用安全架;先熟練高腳杯深蹲再加重。
+leg-extension|坐姿腿伸展|Leg extension|sag|LL|機械|1|QUAD||sfl|調整椅背讓膝對齊轉軸,慢慢伸直膝蓋,頂端停 1 秒再放下。|膝前疼痛時縮小角度或改用其他動作。
+rdl|羅馬尼亞硬舉|Romanian deadlift|sag,ax|LL,TR|槓鈴,啞鈴|2|HAM;Gluteus maximus;Erector spinae|Adductor magnus;GRIP;Latissimus dorsi|sbl|膝微彎固定,髖往後推,重量沿大腿下滑到大腿後側有張力,再把髖往前推回。|背部保持中立;重量離身體越近越好。
+deadlift|硬舉|Conventional deadlift|sag,ax|LL,TR|槓鈴|3|Gluteus maximus;HAM;Erector spinae|QUAD;Latissimus dorsi;Upper trapezius;GRIP|sbl,bfl|槓在腳掌中段上方,先拉緊背闊肌與腹部,再用腳推地把槓拉起。|起始時不要弓背;下背不適時停止。
+hip-thrust|臀推|Hip thrust|sag|LL|槓鈴,徒手|2|Gluteus maximus|HAM;Adductor magnus|sbl,bfl|上背靠椅,腳踩地,髖往上推到軀幹與大腿成一直線,停 1 秒。|頂端收肋骨,不要靠腰椎後仰完成。
+split-squat|分腿蹲|Split squat|sag|LL|徒手,啞鈴|1|QUAD;Gluteus maximus|ADD;Gluteus medius|sfl|前後腳站開,身體垂直往下,後膝接近地面後用前腳推起。|前腳全腳掌著地;平衡不足時扶牆。
+step-up|登階|Step-up|sag|LL|徒手,啞鈴|1|QUAD;Gluteus maximus|Gluteus medius;Gastrocnemius|sfl,ll|整個腳掌踩上箱子,用上方腿的力量站起,再慢慢下來。|不要用下方腳蹬地借力;箱高以膝不高於髖為宜。
+nordic-curl|北歐腿後勾|Nordic hamstring curl|sag|LL|徒手|3|HAM;Biceps femoris, short head|Gastrocnemius;Gracilis;Popliteus|sbl|跪姿固定腳踝,身體成一直線慢慢前傾,用腿後側控制速度,雙手接地後推回。|離心負荷高、易痠痛,從少量開始。
+leg-curl|腿後勾|Leg curl|sag|LL|機械|1|HAM;Biceps femoris, short head|Gastrocnemius;Gracilis;Sartorius;Popliteus;Plantaris|sbl|膝對齊機器轉軸,腳跟往臀部勾,慢慢放回。|骨盆貼穩墊子,避免拱腰。
+calf-raise|站姿提踵|Standing calf raise|sag|LL|徒手,啞鈴|1|Gastrocnemius;Soleus|Plantaris;Flexor hallucis longus;Tibialis posterior|sbl|前腳掌踩在階梯邊緣,腳跟下沉後盡量踮高,停 1 秒慢慢放下。|扶穩牆面;跟腱疼痛時從地面版本開始。
+seated-calf|坐姿提踵|Seated calf raise|sag|LL|啞鈴,機械|1|Soleus|Flexor digitorum longus;Tibialis posterior|sbl|膝彎 90 度、重量放在大腿上,腳跟抬高再慢慢放下。|屈膝會減少腓腸肌參與,重點在比目魚肌。
+tib-raise|脛前肌抬腳尖|Tibialis raise|sag|LL|徒手|1|Tibialis anterior|Extensor digitorum longus;Extensor hallucis longus;Fibularis tertius|sfl|背靠牆、腳跟離牆約一步,膝伸直,把腳尖往上勾再慢慢放下。|腳離牆越遠越難。
+hip-flexor-march|彈力帶抬膝|Banded march|sag|LL|彈力帶|1|Psoas major;Iliacus|Rectus femoris;Sartorius;Tensor fasciae latae;Pectineus|dfl|彈力帶套在兩腳背,站直後單腳抬膝到髖高,停 2 秒換邊。|軀幹不後仰;需要時扶牆。
+
+# 下肢:額狀面
+lateral-lunge|側弓步|Lateral lunge|fro|LL|徒手,啞鈴|1|Gluteus medius;ADD;Gluteus maximus|QUAD;Gracilis;Gluteus minimus|ll,dfl|往側邊跨一大步,臀往後坐,另一腿伸直,再推回起點。|膝蓋對準腳尖;內收肌緊時先縮小幅度。
+side-leg-raise|側躺抬腿|Side-lying hip abduction|fro|LL|徒手,彈力帶|1|Gluteus medius;Gluteus minimus|Tensor fasciae latae|ll|側躺、下腿微彎,上腿伸直略往後,腳跟帶動抬高約 30 度。|骨盆不要往後倒;腳尖朝前。
+band-walk|彈力帶側走|Lateral band walk|fro|LL|彈力帶|1|Gluteus medius;Gluteus minimus|Tensor fasciae latae;Gluteus maximus|ll|彈力帶套在膝上或腳踝,半蹲姿往側邊小步走,全程保持張力。|膝蓋不內夾;軀幹不左右晃。
+hip-hike|單腳骨盆上提|Pelvic drop / hip hike|fro,af|LL,TR|徒手|1|Gluteus medius;Gluteus minimus|Quadratus lumborum;Tensor fasciae latae|ll|單腳站在階梯上,懸空側骨盆先慢慢下降,再用站立側臀部把骨盆提平。|站立膝保持伸直但不鎖死。
+copenhagen|哥本哈根側撐|Copenhagen plank|fro,af|LL,TR|徒手|3|ADD;Gracilis|Pectineus;OBL;Quadratus lumborum|dfl,ffl|側撐,上方腿內側放在椅上,用內收肌把骨盆撐起。|先用膝蓋支撐的版本;鼠蹊疼痛時停止。
+ball-squeeze|仰臥夾球|Adductor squeeze|fro|LL|其他|1|ADD;Gracilis|Pectineus;Levator ani|dfl|仰臥屈膝,膝間夾球或枕頭,平穩用力 5–10 秒後放鬆。|不要憋氣。
+lateral-step-down|側向下階|Lateral step-down|fro,sag|LL|徒手|2|Gluteus medius;QUAD|Gluteus maximus;Tibialis posterior|ll|單腳站在箱邊,另一腳慢慢往下點地再站起。|保持骨盆水平,膝對準第二、三趾。
+band-eversion|彈力帶足外翻|Banded ankle eversion|fro|LL|彈力帶|1|FIB|Fibularis tertius;Extensor digitorum longus|ll,spl|坐姿,彈力帶繞在腳外側,小腿不動,把腳掌往外翻再慢慢回。|踝扭傷急性期請先就醫評估。
+band-inversion|彈力帶足內翻|Banded ankle inversion|fro|LL|彈力帶|1|Tibialis posterior|Tibialis anterior;Flexor digitorum longus;Flexor hallucis longus|dfl|坐姿,彈力帶繞在腳內側,小腿不動,把腳掌往內轉再慢慢回。|動作來自踝部,不要轉動膝。
+
+# 下肢:水平面
+clamshell|蚌殼式|Clamshell|tra,fro|LL|徒手,彈力帶|1|HIPER;Gluteus medius|Gluteus maximus;Sartorius|ll|側躺屈膝、腳跟相靠,骨盆固定,把上方膝蓋打開再慢慢闔上。|骨盆後倒代表幅度太大。
+hip-ir|坐姿髖內旋|Seated hip internal rotation|tra|LL|彈力帶|1|Gluteus minimus;Tensor fasciae latae|Gluteus medius;Adductor longus|spl|坐姿、膝夾小毛巾,彈力帶拉住腳踝,把小腿往外帶使大腿內旋。|骨盆坐穩,不要用身體側傾代償。
+rotational-lunge|旋轉弓步|Rotational lunge|tra|LL,TR|徒手,藥球|2|Gluteus maximus;Gluteus medius;OBL|QUAD;ADD;HIPER|spl,bfl|往側後方開步轉身下蹲,腳尖跟著轉,再推回正面。|後腳要一起轉動,避免扭轉膝蓋。
+curtsy-lunge|交叉後弓步|Curtsy lunge|tra,fro|LL|徒手,啞鈴|2|Gluteus medius;Gluteus maximus|QUAD;ADD|ll,spl|一腳往斜後方交叉跨步下蹲,再推回站直。|膝蓋不適時改做一般後弓步。
+tibial-rotation|坐姿脛骨內旋|Seated tibial internal rotation|tra|LL|徒手,彈力帶|1|Popliteus|Semitendinosus;Semimembranosus;Gracilis;Sartorius|dfl|坐姿屈膝 90 度、腳跟著地,把前腳掌往內轉,停 3 秒再回正。|轉動來自小腿,大腿保持不動。
+
+# 下肢:抗旋轉、抗側屈、抗伸展
+single-leg-rdl|單腳羅馬尼亞硬舉(對側持重)|Contralateral single-leg RDL|ar,sag|LL,TR|啞鈴,壺鈴|2|Gluteus maximus;HAM;Gluteus medius|Erector spinae;Latissimus dorsi;OBL;FIB;Tibialis posterior;Multifidus|bfl,sbl,spl|站立腳的對側手持重,髖後推讓軀幹與後腿成一直線,骨盆保持朝向地面。|抗旋轉重點:不要讓懸空側的骨盆打開。
+single-leg-bridge|單腳橋式|Single-leg glute bridge|ar,sag|LL,TR|徒手|1|Gluteus maximus;HAM|Gluteus medius;OBL;Multifidus|bfl,sbl|仰臥單腳踩地,把骨盆推起停 3 秒,另一腿伸直。|兩側骨盆保持同高;腿後側抽筋時把腳跟拉近。
+offset-split-squat|單側負重分腿蹲|Offset-loaded split squat|ar,af,sag|LL,TR|啞鈴,壺鈴|2|QUAD;Gluteus maximus;Gluteus medius|OBL;Quadratus lumborum;ADD|spl,ll|只在一側手持重做分腿蹲,軀幹維持正直。|以軀幹不傾斜、不轉動為重量上限。
+pallof-split|分腿蹲姿抗旋轉推|Split-stance Pallof press|ar|LL,TR|滑輪,彈力帶|2|OBL;Transversus abdominis|Gluteus medius;Gluteus maximus;ADD;QUAD|spl,ffl|側對滑輪、分腿蹲姿,雙手把把手從胸前推直停 3 秒再收回。|骨盆和胸口都朝正前方。
+single-leg-balance-reach|單腳站立伸手|Single-leg reach|ar,af|LL|徒手|1|Gluteus medius;FIB;Tibialis posterior|FOOT;Gluteus maximus;QUAD|ll,spl|單腳站立,手或另一腳往前、側、後方輪流伸遠再回。|膝對準腳尖;旁邊留扶手。
+glute-bridge-march|橋式踏步|Glute bridge march|ar,ae|LL,TR|徒手|2|Gluteus maximus;HAM|Transversus abdominis;OBL;Psoas major|bfl,dfl|維持橋式,輪流把一腳抬離地面,骨盆不下掉也不轉動。|先能穩定維持橋式 30 秒再做。
+suitcase-deadlift|單側硬舉|Suitcase deadlift|af,ax,sag|LL,TR|壺鈴,啞鈴|2|Quadratus lumborum;Gluteus maximus;HAM|OBL;Erector spinae;GRIP;QUAD|ll,sbl|重量放在身體一側,像提行李箱一樣拉起再放下,身體不側傾。|兩側都做,由較弱側決定重量。
+
+# 足部
+short-foot|縮足運動|Short foot exercise|sag|LL|徒手|1|FOOT|Tibialis posterior;Flexor hallucis longus;Dorsal interossei (foot)|dfl,sbl|腳掌平放,腳趾不彎曲,把前腳掌往腳跟方向拉,抬高足弓停 5 秒。|先坐著學會,再進階到單腳站立。
+toe-yoga|腳趾分離抬放|Toe yoga|sag|LL|徒手|1|Extensor hallucis longus;Extensor digitorum longus;Flexor hallucis longus|FOOT;Flexor digitorum longus;Dorsal interossei (foot)|sfl|四趾壓地只抬拇趾,再換成拇趾壓地只抬四趾。|抽筋時休息一下再繼續。
+towel-curl|腳趾抓毛巾|Towel curl|sag|LL|徒手|1|Flexor digitorum longus;Flexor hallucis longus;Flexor digitorum brevis|Quadratus plantae;Abductor hallucis|dfl,sbl|坐姿把腳放在毛巾上,用腳趾把毛巾抓向自己。|腳跟保持著地。
+
+# 上肢:矢狀面
+push-up|伏地挺身|Push-up|sag,ae|UL,TR|徒手|1|PEC;Triceps brachii|Anterior deltoid;Serratus anterior;Rectus abdominis;Coracobrachialis;Anconeus|sfal,sfl|手略寬於肩,身體成一直線下降到胸接近地面,再推起。|手肘與軀幹約 45 度;太難時把手墊高。
+overhead-press|肩推|Overhead press|sag,ae|UL|啞鈴,槓鈴|2|Anterior deltoid;Middle deltoid;Triceps brachii|Upper trapezius;Serratus anterior;Supraspinatus;Upper pectoralis major|sbal,dbal|從肩部往上推到手臂伸直,結束時手臂在耳旁。|肋骨不要外翻、腰不要後仰。
+pull-up|引體向上|Pull-up / chin-up|sag,fro|UL|單槓|3|Latissimus dorsi;Teres major|Biceps brachii;Brachialis;Lower trapezius;RHOM;GRIP|sfal,ifl|先把肩胛往下壓,再把胸口拉向單槓,慢慢下放。|無法完成時使用彈力帶輔助。
+lat-pulldown|滑輪下拉|Lat pulldown|fro,sag|UL|機械,滑輪|1|Latissimus dorsi;Teres major|Biceps brachii;Brachialis;Lower trapezius;RHOM|sfal,ifl,bfl|身體微後傾,把桿拉到鎖骨前方,控制回程。|不要拉到頸後。
+straight-arm-pulldown|直臂下壓|Straight-arm pulldown|sag|UL|滑輪,彈力帶|1|Latissimus dorsi;Teres major|Triceps brachii;Posterior deltoid;Rectus abdominis|ifl,sfal|手肘微彎固定,把桿從眼前高度壓到大腿前。|軀幹不要前後晃。
+row|坐姿划船|Seated row|sag|UL|滑輪,彈力帶|1|Latissimus dorsi;RHOM;Middle trapezius|Posterior deltoid;Biceps brachii;Teres major;Brachioradialis|sfal,dbal|坐直,手肘貼近身體往後拉,最後把肩胛往中間收。|不要聳肩。
+biceps-curl|二頭彎舉|Biceps curl|sag|UL|啞鈴,彈力帶|1|Biceps brachii;Brachialis|Brachioradialis;Supinator;WFLEX|dfal|上臂貼身,掌心朝上彎舉,慢慢放下。|不要甩動身體。
+hammer-curl|錘式彎舉|Hammer curl|sag|UL|啞鈴|1|Brachioradialis;Brachialis|Biceps brachii|dfal|掌心相對做彎舉,慢慢放下。|手腕保持中立。
+triceps-pushdown|三頭下壓|Triceps pushdown|sag|UL|滑輪,彈力帶|1|Triceps brachii;Anconeus||dbal|上臂固定在身側,把手肘伸直,慢慢回到 90 度。|肩膀不要往前捲。
+overhead-triceps|過頭三頭伸展|Overhead triceps extension|sag|UL|啞鈴,滑輪|2|Triceps brachii|Anconeus|dbal|手臂舉過頭,只彎曲與伸直手肘。|肩部不適時改做下壓。
+front-raise|前平舉|Front raise|sag|UL|啞鈴|1|Anterior deltoid|Upper pectoralis major;Coracobrachialis;Serratus anterior|sbal|手臂微彎,往前舉到肩高,慢慢放下。|不要後仰借力。
+shrug|聳肩|Shrug|sag|UL|啞鈴,槓鈴|1|Upper trapezius|Levator scapulae;RHOM;GRIP|sbal|手持重物垂直把肩膀往耳朵提,停 1 秒。|不要轉圈。
+
+# 上肢:額狀面
+lateral-raise|側平舉|Lateral raise|fro|UL|啞鈴,彈力帶|1|Middle deltoid;Supraspinatus|Upper trapezius;Anterior deltoid;Serratus anterior|sbal|手臂略往前 30 度,舉到肩高,慢慢放下。|聳肩時減輕重量。
+y-raise|俯臥 Y 字上舉|Prone Y raise|fro|UL|徒手,啞鈴|1|Lower trapezius|Middle trapezius;Posterior deltoid;Serratus anterior;Supraspinatus|sbal|俯臥,雙臂斜上舉成 Y 字、拇指朝上,抬離地面停 2 秒。|頸部放鬆,先不加重量。
+wall-slide|靠牆滑臂|Wall slide|fro|UL|徒手|1|Serratus anterior;Lower trapezius|Infraspinatus;Upper trapezius|sbal,spl|前臂貼牆,沿牆往上滑成 Y 字,同時輕推牆面。|腰不要離牆後仰。
+
+# 上肢:水平面
+bench-press|臥推|Bench press|tra,sag|UL|槓鈴,啞鈴|2|PEC;Triceps brachii|Anterior deltoid;Coracobrachialis;Serratus anterior|sfal,ffl|肩胛後收貼椅,把重量下放到胸中段再推起。|使用安全架或請人保護。
+incline-press|上斜臥推|Incline press|tra,sag|UL|啞鈴,槓鈴|2|Upper pectoralis major;Anterior deltoid|Triceps brachii;Lower pectoralis major|sfal|椅背約 30 度,往上推到手臂伸直。|椅背太高會變成肩推。
+chest-fly|胸部飛鳥|Chest fly|tra|UL|滑輪,啞鈴|1|PEC|Anterior deltoid;Coracobrachialis;Biceps brachii|sfal,ffl|手肘微彎固定,像抱大樹一樣把雙手合到胸前。|不要讓手肘低於肩太多。
+reverse-fly|反向飛鳥|Reverse fly|tra|UL|啞鈴,彈力帶|1|Posterior deltoid;Middle trapezius;RHOM|Infraspinatus;Teres minor|sbal,dbal|身體前傾或拉彈力帶,手臂往兩側打開到肩高。|用後肩帶動,不要聳肩。
+face-pull|臉拉|Face pull|tra|UL|滑輪,彈力帶|1|Posterior deltoid;Middle trapezius;Infraspinatus|Teres minor;RHOM;Lower trapezius|sbal,dbal|把繩子拉向臉部兩側,結束時手比手肘高。|重量要輕,重點是外旋。
+external-rotation|肩外旋|Shoulder external rotation|tra|UL|彈力帶,滑輪|1|Infraspinatus;Teres minor|Posterior deltoid;Supraspinatus|dbal|手肘夾毛巾貼身彎 90 度,把前臂往外轉,慢慢回。|手肘不離開身體。
+internal-rotation|肩內旋|Shoulder internal rotation|tra|UL|彈力帶,滑輪|1|Subscapularis|Lower pectoralis major;Latissimus dorsi;Teres major|dbal|手肘貼身彎 90 度,把前臂往腹部轉,慢慢回。|肩膀不要往前突。
+push-up-plus|伏地挺身加強式|Push-up plus|tra,sag|UL|徒手|1|Serratus anterior|Pectoralis minor;PEC;Triceps brachii|spl,dbal|在伏地挺身頂端把地面再推遠一點,讓肩胛分開,停 2 秒。|只動肩胛,不要拱腰。
+dip-shrug|撐體下壓|Scapular dip|sag|UL|其他|2|Pectoralis minor;Lower trapezius|Subclavius;Lower pectoralis major;Latissimus dorsi|dfal|雙手撐在椅把或雙槓,手肘伸直,用肩胛下壓把身體抬高幾公分。|肩前疼痛時停止。
+
+# 上肢:抗旋轉、抗側屈、抗伸展
+pallof-press|抗旋轉推|Pallof press|ar|UL,TR|滑輪,彈力帶|1|OBL;Transversus abdominis|Multifidus;Gluteus medius;PEC;Serratus anterior|spl,ffl|側對滑輪站立,雙手把把手從胸前推直,停 3–5 秒再收回。|身體不要被拉轉;先用輕阻力。
+renegade-row|棒式划船|Renegade row|ar,ae|UL,TR|啞鈴|3|Latissimus dorsi;OBL|Transversus abdominis;RHOM;Serratus anterior;Triceps brachii;Gluteus maximus|bfl,spl|雙手握啞鈴撐棒式、雙腳打開,一手划船時骨盆保持水平。|先能做肩點地 20 下再進階。
+shoulder-tap|棒式肩點地|Plank shoulder tap|ar,ae|UL,TR|徒手|2|OBL;Serratus anterior|Transversus abdominis;Rectus abdominis;CUFF;PEC|spl,ffl|高棒式,輪流用手碰對側肩膀,骨盆不晃動。|雙腳打開較容易。
+single-arm-bench|單手啞鈴臥推|Single-arm dumbbell press|ar,tra|UL,TR|啞鈴|2|PEC;Triceps brachii;OBL|Anterior deltoid;Gluteus maximus;Transversus abdominis|ffl,sfal|只用一手臥推,另一手空著,身體貼穩椅面不滾動。|從雙手重量的七成開始。
+single-arm-cable-row|分腿站單手划船|Split-stance single-arm row|ar,tra|UL,TR|滑輪,彈力帶|2|Latissimus dorsi;RHOM;Middle trapezius|OBL;Gluteus maximus;Biceps brachii;Posterior deltoid;Multifidus|bfl,spl|分腿站,單手划船,骨盆朝前不跟著轉。|想練旋轉時才讓胸椎跟著轉。
+single-arm-cable-press|分腿站單手前推|Split-stance single-arm press|ar,tra|UL,TR|滑輪,彈力帶|2|PEC;Serratus anterior;OBL|Anterior deltoid;Triceps brachii;Adductor longus|ffl,sfal|背對滑輪分腿站,單手前推,軀幹不被往後拉轉。|推手的對側腳在前較穩。
+half-kneel-press|半跪單手肩推|Half-kneeling single-arm press|af,ar,sag|UL,TR|啞鈴,壺鈴|2|Anterior deltoid;Middle deltoid;OBL|Triceps brachii;Quadratus lumborum;Gluteus maximus;Serratus anterior;Rectus abdominis|ll,ifl|半跪姿,跪地側單手肩推,臀部夾緊、軀幹直立。|不要側彎借力。
+suitcase-carry|單側提重行走|Suitcase carry|af|UL,TR|壺鈴,啞鈴|1|Quadratus lumborum;OBL|GRIP;Gluteus medius;Upper trapezius;CUFF|ll,sbal|單手提重,身體直立走 20–30 公尺後換手。|身體傾斜時減輕重量。
+bottoms-up-hold|壺鈴倒立提握|Bottoms-up kettlebell hold|af,ar|UL,TR|壺鈴|2|CUFF;GRIP|Serratus anterior;Anterior deltoid;OBL;WFLEX|dbal,dfal|壺鈴底部朝上握在肩前,手肘約 90 度,維持 15–20 秒。|用很輕的壺鈴,周圍淨空。
+ab-wheel|健腹輪|Ab wheel rollout|ae|UL,TR|其他|3|Rectus abdominis;Latissimus dorsi;Transversus abdominis|OBL;Triceps brachii;Serratus anterior;Psoas major|sfl,ifl|跪姿,收緊腹部往前滾,在腰不塌的最遠處拉回。|下背下陷就代表太遠。
+bear-crawl|熊爬|Bear crawl|ar,ae|UL,LL,TR|徒手|2|Serratus anterior;OBL;Transversus abdominis|QUAD;CUFF;Triceps brachii;Psoas major|spl,ffl,dfl|四足跪姿膝離地 3 公分,對側手腳同時小步前進。|背上想像放一杯水。
+
+# 核心
+dead-bug|死蟲式|Dead bug|ae,ar|TR|徒手|1|Transversus abdominis;Rectus abdominis|OBL;Psoas major;Diaphragm|dfl,sfl|仰臥手腳朝上,呼氣時慢慢放下對側手腳,腰保持貼地。|腰離地時縮小幅度。
+bird-dog|鳥狗式|Bird dog|ar,ax|UL,LL,TR|徒手|1|Multifidus;Erector spinae;Gluteus maximus|OBL;Transversus abdominis;Lower trapezius;Posterior deltoid|bfl,sbl,spl|四足跪姿,對側手腳伸直停 5 秒,骨盆保持水平。|手腳不必抬高,伸遠即可。
+plank|棒式|Plank|ae|TR|徒手|1|Rectus abdominis;Transversus abdominis|OBL;Serratus anterior;QUAD;Gluteus maximus|sfl|前臂撐地,身體成一直線,夾臀收腹維持 20–40 秒。|腰痠時縮短時間。
+side-plank|側棒式|Side plank|af,fro|TR|徒手|1|OBL;Quadratus lumborum|Gluteus medius;Transversus abdominis;Middle deltoid;CUFF|ll|前臂撐地,骨盆抬高成一直線維持 15–30 秒。|太難時膝蓋著地。
+side-bend|啞鈴側彎|Dumbbell side bend|fro|TR|啞鈴|1|OBL;Quadratus lumborum|Erector spinae|ll|單手持重,身體往持重側慢慢側彎再站直。|只在額狀面移動,不要前傾。
+crunch|捲腹|Crunch|sag|TR|徒手|1|Rectus abdominis|OBL|sfl|仰臥屈膝,把肋骨往骨盆捲起,肩胛離地即可。|不要用手拉脖子。
+hanging-knee-raise|懸吊抬膝|Hanging knee raise|sag|TR|單槓|2|Rectus abdominis;Psoas major;Iliacus|OBL;Rectus femoris;GRIP;Tensor fasciae latae|sfl,dfl|懸吊,抬膝並把骨盆往上捲,慢慢放下。|不要擺盪。
+back-extension|背伸展|Back extension|sag|TR|機械,徒手|1|Erector spinae;Gluteus maximus;Multifidus|HAM|sbl|髖靠墊邊,身體前彎後抬到成一直線。|不要過度後仰。
+woodchop|滑輪劈砍|Cable woodchop|tra|UL,TR|滑輪,彈力帶|2|OBL|Latissimus dorsi;Rectus abdominis;Gluteus maximus;Serratus anterior;ADD|spl,ffl,bfl|從高處斜拉到對側髖部,髖與胸一起轉,後腳跟著轉動。|旋轉來自髖與胸椎,不是腰。
+rotational-throw|藥球旋轉拋|Rotational medicine ball throw|tra|UL,LL,TR|藥球|2|OBL;Gluteus maximus|PEC;Gluteus medius;Adductor magnus;Latissimus dorsi;Upper trapezius|spl,ffl,bfl|側對牆,由後腳蹬地轉髖,把球拋向牆面。|用輕球做速度,動作變慢就休息。
+vacuum|腹橫肌收縮|Abdominal bracing / hollowing|ae|TR|徒手|1|Transversus abdominis;Levator ani|Multifidus;Diaphragm|dfl|仰臥屈膝,呼氣時輕輕收下腹,維持 10 秒並持續呼吸。|不要憋氣。
+diaphragm-breathing|腹式呼吸|Diaphragmatic breathing|mob|TR|徒手|1|Diaphragm|External intercostal;Internal intercostal;Transversus abdominis;Levator ani;SCAL|dfl|仰臥,鼻吸 4 秒讓下肋往四周擴張,再用嘴慢吐 6 秒。|頭暈時恢復自然呼吸。
+kegel|骨盆底收縮|Pelvic floor contraction|sag|TR|徒手|1|Levator ani|Transversus abdominis|dfl|像忍住排氣一樣往上提,維持 5 秒,再完全放鬆 5 秒。|放鬆與收縮同樣重要;有骨盆疼痛請先諮詢專業人員。
+
+# 頸部
+chin-tuck|收下巴|Chin tuck|sag|TR|徒手|1|Deep neck flexors|Sternocleidomastoid;Suboccipitals|dfl,sfl|視線水平,把頭往正後方平移,停 5 秒。|不是低頭;手麻時停止並就醫。
+neck-isometric|頸部等長抗阻|Isometric neck hold|af,ar,sag|TR|徒手|1|Sternocleidomastoid;SCAL;Splenius capitis;Suboccipitals|Upper trapezius;Levator scapulae;Multifidus|ll,sbl,spl|手掌抵住頭的前、側、後方,輕輕互推 5–10 秒,頭不移動。|用三成力即可;不要憋氣。
+
+# 前臂與手
+wrist-curl|腕屈曲|Wrist curl|sag|UL|啞鈴|1|WFLEX|GRIP|sfal|前臂放在大腿、掌心朝上,彎起手腕再慢慢放下。|重量要輕。
+wrist-extension|腕伸展|Reverse wrist curl|sag|UL|啞鈴|1|WEXT|Extensor digiti minimi;Brachioradialis;Extensor indicis|sbal|前臂放在大腿、掌心朝下,抬起手背再慢慢放下。|手肘外側痛時減量並放慢下放。
+pronation-supination|前臂旋轉|Forearm pronation / supination|tra|UL|啞鈴,其他|1|Pronator teres;Pronator quadratus;Supinator|Biceps brachii;Brachioradialis|dfal|手肘彎 90 度貼身,握住槌子或啞鈴一端,慢慢把掌心轉上、轉下。|手肘不要離開身體。
+dead-hang|單槓懸吊|Dead hang|sag|UL|單槓|1|GRIP|Latissimus dorsi;WFLEX;Lumbricals (hand);Teres major|sfal,ifl|握住單槓懸吊 15–40 秒,肩膀保持輕微用力。|肩關節不穩者不要做。
+finger-extension|橡皮筋張指|Rubber band finger extension|fro|UL|彈力帶|1|Extensor digitorum;Dorsal interossei (hand);Abductor digiti minimi (hand);Abductor pollicis longus|Extensor pollicis brevis;Extensor pollicis longus;Extensor indicis;Extensor digiti minimi;Abductor pollicis brevis|sbal,dbal|橡皮筋套在五指外側,張開手指停 2 秒再慢慢合。|手腕保持中立。
+pinch-hold|捏握|Pinch hold|sag|UL|其他|1|Adductor pollicis;Opponens pollicis;Flexor pollicis longus|Lumbricals (hand);Palmar interossei (hand);Abductor pollicis brevis;Flexor digitorum profundus|dfal|用拇指和其他手指捏住槓片或書本 15–30 秒。|拇指根部疼痛時停止。
+
+# 伸展與活動度
+hamstring-stretch|腿後側伸展|Hamstring stretch|mob,sag|LL|徒手|1|HAM|Gastrocnemius|sbl|一腳跟放在低椅上,背打直,從髖部往前傾到大腿後側有拉力,停 30 秒。|不要彎腰去碰腳尖;有放射性麻痛時停止。
+calf-stretch|小腿伸展|Calf stretch|mob,sag|LL|徒手|1|Gastrocnemius;Soleus|Plantaris|sbl|扶牆弓步,後腳跟踩地伸直膝停 30 秒,再微彎膝停 30 秒。|腳尖朝正前方。
+hip-flexor-stretch|半跪髖屈肌伸展|Half-kneeling hip flexor stretch|mob,sag|LL|徒手|1|Psoas major;Iliacus;Rectus femoris|Tensor fasciae latae|dfl,sfl|半跪,先夾臀讓骨盆後傾,再把身體往前移,停 30 秒。|不要用腰後仰代替。
+adductor-rockback|內收肌搖擺|Adductor rock back|mob,fro|LL|徒手|1|ADD;Gracilis|Pectineus|dfl|四足跪姿,一腿往側邊伸直,臀部往後坐再回來。|動作緩慢,幅度以無痛為準。
+figure-four|仰臥 4 字伸展|Figure-four stretch|mob,tra|LL|徒手|1|Piriformis;Gluteus maximus|Gluteus medius;Obturator internus;Quadratus femoris|sbl|仰臥,腳踝放在對側膝上,把下方大腿抱向胸口,停 30 秒。|膝蓋不適時減少角度。
+side-stretch|站姿側彎伸展|Standing side stretch|mob,fro|TR|徒手|1|Latissimus dorsi;OBL;Quadratus lumborum|Tensor fasciae latae;External intercostal|ll,ifl|一手舉過頭往對側彎,腳交叉於後,停 30 秒。|不要往前或往後倒。
+open-book|側躺開書式|Open book rotation|mob,tra|TR,UL|徒手|1|OBL;PEC|RHOM;Multifidus;External intercostal|spl,sfal|側躺屈膝,上方手臂往後打開,眼睛跟著手轉。|膝蓋保持相疊。
+doorway-stretch|門框胸部伸展|Doorway pec stretch|mob,tra|UL|徒手|1|PEC;Pectoralis minor|Anterior deltoid;Biceps brachii;Coracobrachialis|sfal,dfal|前臂靠門框,身體往前踏一步到胸前有拉力,停 30 秒。|肩關節曾脫位者避免。
+upper-trap-stretch|上斜方肌與提肩胛肌伸展|Upper trap and levator stretch|mob,fro|TR|徒手|1|Upper trapezius;Levator scapulae|SCAL;Splenius capitis|sbal,dbal|手扶頭側輕輕帶向對側,停 30 秒;再把臉轉向腋下停 30 秒。|力量要輕,不要快速拉扯。
+wrist-stretch|前臂伸展|Wrist flexor and extensor stretch|mob,sag|UL|徒手|1|WFLEX;WEXT|GRIP;Pronator teres|sfal,sbal|手臂伸直,另一手把手掌往後扳停 30 秒,再往下扳停 30 秒。|出現麻感時停止。

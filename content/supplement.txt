@@ -1,0 +1,247 @@
+# 由 Z-Anatomy 補充的結構。@系統(圖譜分類) 之後每行:來源英文名稱|中文|顯示用英文(省略=同來源)
+@muscular
+Temporalis muscle|顳肌|Temporalis
+Superficial part of masseter|咬肌淺部
+Deep part of masseter|咬肌深部
+Superior head of lateral pterygoid muscle|翼外肌上頭|Superior head of lateral pterygoid
+Inferior head of lateral pterygoid muscle|翼外肌下頭|Inferior head of lateral pterygoid
+Medial pterygoid muscle|翼內肌|Medial pterygoid
+Bucinator|頰肌|Buccinator
+Orbital part of orbicularis oculi|眼輪匝肌眶部
+Palpebral part of orbicularis oculi|眼輪匝肌瞼部
+Orbicularis oris muscle|口輪匝肌|Orbicularis oris
+Frontalis muscle|額肌|Frontalis
+Occipitalis muscle|枕肌|Occipitalis
+Corrugator supercilii|皺眉肌
+Procerus muscle|降眉間肌|Procerus
+Nasalis muscle|鼻肌|Nasalis
+Levator labii superioris|提上唇肌
+Levator nasolabialis|提上唇鼻翼肌|Levator labii superioris alaeque nasi
+Levator anguli oris|提口角肌
+Zygomaticus major muscle|顴大肌|Zygomaticus major
+Zygomaticus minor muscle|顴小肌|Zygomaticus minor
+Risorius muscle|笑肌|Risorius
+Depressor anguli oris|降口角肌
+Depressor labii inferioris|降下唇肌
+Mentalis muscle|頦肌|Mentalis
+Latissimus dorsi muscle|背闊肌|Latissimus dorsi
+Quadratus lumborum muscle|腰方肌|Quadratus lumborum
+Internal abdominal oblique muscle|腹內斜肌|Internal oblique
+Transversus abdominis muscle|腹橫肌|Transversus abdominis
+Rectus abdominis muscle|腹直肌|Rectus abdominis
+Pyramidalis muscle|錐狀肌|Pyramidalis
+Multifidus colli muscle|頸多裂肌|Multifidus cervicis
+Multifidus thoracis muscle|胸多裂肌|Multifidus thoracis
+Multifidus lumborum muscle|腰多裂肌|Multifidus lumborum
+Extensor digitorum brevis|伸趾短肌
+Dorsal interossei muscles of foot|背側骨間肌(足)|Dorsal interossei of foot
+@joints
+Inguinal ligament|腹股溝韌帶
+Plantar aponeurosis|足底腱膜
+Palmar aponeurosis|掌腱膜
+Extensor retinaculum of wrist|伸肌支持帶(腕)
+Flexor retinaculum of ankle|屈肌支持帶(踝)
+Anterior cruciate ligament|前十字韌帶(ACL)
+Posterior cruciate ligament|後十字韌帶(PCL)
+Medial meniscus|內側半月板
+Lateral meniscus|外側半月板
+Superficial part of tibial collateral ligament|內側副韌帶淺部(MCL)
+Deep part of tibial collateral ligament|內側副韌帶深部(MCL)
+Fibular collateral ligament|外側副韌帶(LCL)
+Transverse ligament of knee|膝橫韌帶
+Oblique popliteal ligament|膕斜韌帶
+Arcuate popliteal ligament|膕弓狀韌帶
+Anterior talofibular ligament|前距腓韌帶(ATFL)
+Calcaneofibular ligament|跟腓韌帶(CFL)
+Posterior talofibular ligament|後距腓韌帶(PTFL)
+Tibionavicular ligament|脛舟韌帶(三角韌帶)|Tibionavicular ligament (deltoid)
+Tibiocalcaneal ligament|脛跟韌帶(三角韌帶)|Tibiocalcaneal ligament (deltoid)
+Posterior tibiotalar ligament|脛距後韌帶(三角韌帶)|Posterior tibiotalar ligament (deltoid)
+Anterior tibiofibular ligament|脛腓前韌帶
+Posterior tibiofibular ligament|脛腓後韌帶
+Plantar calcaneonavicular ligament|跟舟足底韌帶(彈簧韌帶)|Plantar calcaneonavicular (spring) ligament
+Descending part of iliofemoral ligament|髂股韌帶下行部
+Transverse part of iliofemoral ligament|髂股韌帶橫部
+Pubofemoral ligament|恥股韌帶
+Ischiofemoral ligament|坐股韌帶
+Ligament of head of femur|股骨頭韌帶
+Acetabular labrum|髖臼唇
+Pubic symphysis|恥骨聯合
+Sacrospinous ligament|薦棘韌帶
+Sacrotuberous ligament|薦結節韌帶
+Iliolumbar ligament|髂腰韌帶
+Obturator membrane|閉孔膜
+Anterior sacro-iliac ligament|薦髂前韌帶
+Posterior sacro-iliac ligament|薦髂後韌帶
+Articular disc of temporomandibular joint|顳頜關節盤
+Lateral temporomandibular ligament|顳頜外側韌帶
+Sphenomandibular ligament|蝶下頜韌帶
+Stylomandibular ligament|莖突下頜韌帶
+Annular ligament of radius|橈骨環狀韌帶
+Radial collateral ligament|橈側副韌帶(肘)|Radial collateral ligament of elbow
+Ulnar collateral ligament|尺側副韌帶(肘)|Ulnar collateral ligament of elbow
+Glenoid labrum|關節盂唇
+Coracohumeral ligament|喙肱韌帶
+Superior glenohumeral ligament|盂肱上韌帶
+Middle glenohumeral ligament|盂肱中韌帶
+Inferior glenohumeral ligament|盂肱下韌帶
+Transverse humeral ligament|肱骨橫韌帶
+Coraco-acromial ligament|喙肩峰韌帶
+Acromioclavicular ligament|肩鎖韌帶
+Conoid ligament|錐狀韌帶(喙鎖韌帶)|Conoid ligament (coracoclavicular)
+Trapezoid ligament|斜方韌帶(喙鎖韌帶)|Trapezoid ligament (coracoclavicular)
+Superior transverse scapular ligament|肩胛上橫韌帶
+Costoclavicular ligament|肋鎖韌帶
+Anterior longitudinal ligament|前縱韌帶
+Posterior longitudinal ligament|後縱韌帶
+Ligamenta flava|黃韌帶
+Interspinous ligaments|棘間韌帶
+Supraspinous ligament|棘上韌帶
+Nuchal ligament|項韌帶
+@nervous
+Olfactory nerve (I)|嗅神經(CN I)|Olfactory nerve (CN I)
+Oculomotor nerve (III)|動眼神經主幹(CN III)|Oculomotor nerve (CN III)
+Trigeminal nerve (V)|三叉神經(CN V)|Trigeminal nerve (CN V)
+Maxillary nerve|上頜神經(CN V2)|Maxillary nerve (CN V2)
+Anterior division of mandibular nerve|下頜神經前幹(CN V3)|Anterior division of mandibular nerve (CN V3)
+Posterior division of mandibular nerve|下頜神經後幹(CN V3)|Posterior division of mandibular nerve (CN V3)
+Buccal nerve|頰神經
+Inferior alveolar nerve|下齒槽神經
+Mental nerve|頦神經
+Lingual nerve|舌神經
+Abducens nerve (VI)|外旋神經(CN VI)|Abducens nerve (CN VI)
+Facial nerve (VII)|顏面神經(CN VII)|Facial nerve (CN VII)
+Chorda tympani|鼓索
+Vestibulocochlear nerve (VIII)|前庭耳蝸神經(CN VIII)|Vestibulocochlear nerve (CN VIII)
+Glossopharyngeal nerve (IX)|舌咽神經(CN IX)|Glossopharyngeal nerve (CN IX)
+Vagus nerve (X)|迷走神經(CN X)|Vagus nerve (CN X)
+Accessory nerve (XI)|副神經(CN XI)|Accessory nerve (CN XI)
+Hypoglossal nerve (XII)|舌下神經(CN XII)|Hypoglossal nerve (CN XII)
+White matter of spinal cord|脊髓白質
+Anterior horn of spinal cord|脊髓前角
+Posterior horn of spinal cord|脊髓後角
+Cauda equina|馬尾
+Spinal ganglion|脊神經節(背根神經節)|Spinal (dorsal root) ganglion
+Anterior root of spinal nerve|脊神經前根
+Posterior root of spinal nerve|脊神經後根
+Sympathetic trunk|交感神經幹
+Ganglia of sympathetic trunk|交感神經幹神經節
+Falx cerebri|大腦鐮
+Roots of brachial plexus|臂神經叢根
+Superior trunk of brachial plexus|臂神經叢上幹
+Middle trunk of brachial plexus|臂神經叢中幹
+Inferior trunk of brachial plexus|臂神經叢下幹
+Anterior division of superior trunk of brachial plexus|臂神經叢上幹前股
+Posterior division of superior trunk of brachial plexus|臂神經叢上幹後股
+Anterior division of middle trunk of brachial plexus|臂神經叢中幹前股
+Posterior division of middle trunk of brachial plexus|臂神經叢中幹後股
+Anterior division of inferior trunk of brachial plexus|臂神經叢下幹前股
+Posterior division of inferior trunk of brachial plexus|臂神經叢下幹後股
+Posterior cord of brachial plexus|臂神經叢後索
+Dorsal scapular nerve|肩胛背神經
+Long thoracic nerve|長胸神經
+Suprascapular nerve|肩胛上神經
+Subclavian nerve|鎖骨下肌神經|Nerve to subclavius
+Lateral pectoral nerve|胸外側神經
+Medial pectoral nerve|胸內側神經
+Superior subscapular nerve|上肩胛下神經|Upper subscapular nerve
+Inferior subscapular nerve|下肩胛下神經|Lower subscapular nerve
+Thoracodorsal nerve|胸背神經
+Axillary nerve|腋神經
+Musculocutaneous nerve|肌皮神經
+Lateral antebrachial cutaneous nerve|前臂外側皮神經
+Medial antebrachial cutaneous nerve|前臂內側皮神經
+Medial brachial cutaneous nerve|臂內側皮神經
+Median nerve|正中神經
+Anterior interosseous nerve of forearm|前骨間神經
+Palmar branch of median nerve|正中神經掌支
+Common palmar digital branches of median nerve|正中神經總掌側指支
+Proper palmar digital branches of median nerve|正中神經固有掌側指支
+Ulnar nerve|尺神經
+Deep branch of ulnar nerve|尺神經深支
+Superficial branch of ulnar nerve|尺神經淺支
+Dorsal branch of ulnar nerve|尺神經手背支
+Radial nerve|橈神經
+Deep branch of radial nerve|橈神經深支
+Superficial branch of radial nerve|橈神經淺支
+Posterior interosseous nerve of forearm|後骨間神經
+Posterior antebrachial cutaneous nerve|前臂後皮神經
+Intercostal nerves|肋間神經
+Iliohypogastric nerve|髂腹下神經
+Ilio-inguinal nerve|髂腹股溝神經|Ilioinguinal nerve
+Genitofemoral nerve|生殖股神經
+Lateral femoral cutaneous nerve|股外側皮神經
+Femoral nerve|股神經
+Anterior cutaneous branches of femoral nerve|股神經前皮支
+Saphenous nerve|隱神經
+Obturator nerve|閉孔神經
+Anterior branch of obturator nerve|閉孔神經前支
+Posterior branch of obturator nerve|閉孔神經後支
+Superior gluteal nerve|臀上神經
+Posterior femoral cutaneous nerve|股後皮神經
+Nerve to piriformis muscle|梨狀肌神經|Nerve to piriformis
+Nerve to quadratus femoris muscle|股方肌神經|Nerve to quadratus femoris
+Pudendal nerve|陰部神經
+Sciatic nerve|坐骨神經
+Tibial nerve|脛神經
+Common fibular nerve|腓總神經
+Deep fibular nerve|深腓神經
+Superficial fibular nerve|淺腓神經
+Medial sural cutaneous nerve|腓腸內側皮神經
+Sural nerve|腓腸神經
+Medial plantar nerve|足底內側神經
+Lateral plantar nerve|足底外側神經
+@arterial
+External carotid artery|外頸動脈
+Facial artery|顏面動脈
+Occipital artery|枕動脈
+Ascending pharyngeal artery|咽升動脈
+Maxillary artery|上頜動脈
+Middle meningeal artery|中硬腦膜動脈
+Inferior alveolar artery|下齒槽動脈
+Superficial temporal artery|顳淺動脈
+Transverse facial artery|面橫動脈
+Deep femoral artery|股深動脈
+Medial circumflex femoral artery|旋股內側動脈
+Fibular artery|腓動脈
+Superior gluteal artery|臀上動脈
+Inferior gluteal artery|臀下動脈
+Obturator artery|閉孔動脈
+Internal pudendal artery|陰部內動脈
+@venous
+External jugular vein|外頸靜脈
+Facial vein|顏面靜脈
+Retromandibular vein|下頜後靜脈
+Superior sagittal sinus|上矢狀竇
+Straight sinus|直竇
+Transverse sinus|橫竇
+Sigmoid sinus|乙狀竇
+Cavernous sinus|海綿竇
+@respiratory
+Superior lobe of right lung|右肺上葉|Upper lobe (R lung)
+Middle lobe of right lung|右肺中葉|Middle lobe (R lung)
+Inferior lobe of right lung|右肺下葉|Lower lobe (R lung)
+Superior lobe of left lung|左肺上葉|Upper lobe (L lung)
+Inferior lobe of left lung|左肺下葉|Lower lobe (L lung)
+@digestive
+Sigmoid colon|乙狀結腸
+Parotid gland|腮腺
+Parotid duct|腮腺管
+@endocrine
+Thyroid gland|甲狀腺
+Superior parathyroid gland|上副甲狀腺
+Inferior parathyroid gland|下副甲狀腺
+Palatine tonsil|腭扁桃腺
+Lateral axillary nodes|腋外側淋巴結
+Central axillary nodes|腋中央淋巴結
+Apical axillary nodes|腋尖淋巴結
+Anterior axillary nodes|腋前(胸肌)淋巴結
+Posterior axillary nodes|腋後(肩胛下)淋巴結
+Superomedial superficial inguinal nodes|腹股溝淺淋巴結上內群
+Superolateral superficial inguinal nodes|腹股溝淺淋巴結上外群
+Inferior superficial inguinal nodes|腹股溝淺淋巴結下群
+Jugulodigastric node|頸靜脈二腹肌淋巴結
+Submandibular nodes|頜下淋巴結
+Submental nodes|頦下淋巴結
+Lateral aortic nodes|主動脈外側淋巴結
+Pre-aortic nodes|主動脈前淋巴結
