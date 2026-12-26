@@ -55,6 +55,13 @@ npm run dev
 
 改其他檔案後執行 `npm run data` 重新產生 `public/data/`。這需要先從 [BodyParts3D 下載頁](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html)取得 `isa_BP3D_4.0_obj_99.zip`(136 MB)與 `isa_element_parts.txt`,放到 `data/raw/`,並把所有 `.obj` 解壓到 `data/raw/obj/`。再執行 `npm run fetch-supplement` 下載 Z-Anatomy 補充模型(約 30 MB);略過這一步仍可建置,只是沒有補充結構。女性生殖器官用 `npm run fetch-female` 下載(約 4 MB),同樣可略過。
 
+## 部署到 GitHub Pages
+
+1. 在 GitHub 儲存庫的 Settings → Pages,把 Source 設為 **GitHub Actions**。
+2. 推送到 `main`,或在 Actions 頁手動執行「Deploy to GitHub Pages」。
+
+流程會先跑測試再打包,測試失敗就不會發布。設定檔在 `.github/workflows/deploy.yml`。
+
 ## 授權
 
 | 內容 | 授權 |
