@@ -1,0 +1,581 @@
+# 動作示範。角度用度、距離用公釐;x 往左、y 為離地高度、z 往前,原點在髖部正下方。
+# @macro 名稱=姿勢參數
+# @動作代號|視角|每段秒數(加 h 表示停住維持)|器材      視角填 - 代表沒有 3D 示範,只列注意重點
+# > 關鍵姿勢(只寫和上一個姿勢不同的參數)     ! 身體部位|常見錯誤 → 修正
+# 參數:p 骨盆位置、rp/rr/ry 骨盆前傾/側傾/轉、lf/ls/lr 脊柱屈/側彎/轉、nf/nb/nr 頸;F 腳踝位置、he 踮腳、to 腳尖外開、kn 膝外開
+#   hf/ha/hr 髖屈/外展/外旋、kf 膝屈、af 踝背屈;H 手腕位置、eb 手肘方向;sf/sa/sh/sr 肩屈/外展/水平外展/外旋、ef 肘屈、pr 前臂旋前、wf 腕屈、gs/gp 肩胛上提/前突
+#   .l .r 指定左右;不寫就是兩側對稱
+@macro STAND=p=0,878,0
+@macro SQUAT=p=0,490,-200 rp=32 lf=8 nf=-20
+@macro GOB=sf=25 ef=125 sr=-35 pr=90
+@macro HANG=pr=90 ef=8
+@macro HIPS=sa=38 sf=-12 ef=95 sr=-55
+@macro SUPINE=p=0,100,0 rp=-90 F=105,0,430 sf=0 sa=18 ef=5 pr=170
+@macro BRIDGE=p=0,360,-90 rp=-122 nf=32
+@macro PLANK=p=0,400,-475 rp=72 nf=-8 hf=0 kf=0 af=8 H=190,45,10 eb=.5,-.8,-.4 pr=170 wf=-75 fi=0
+@macro FOREPLANK=p=0,265,-490 rp=82 nf=-8 hf=0 kf=0 af=8 H=140,45,225 eb=0,-1,.4 pr=170 fi=0
+@macro QUAD=p=0,491,-496 rp=83 nf=-10 hf=83 kf=90 af=-75 H=175,45,0 eb=.4,-.8,-.4 pr=170 wf=-80 fi=0
+@macro KNEEL=p=0,491,0 hf=0 kf=90 af=-75
+@macro HALF=p=0,491,0 hf.r=0 kf.r=90 af.r=-75 F.l=100,0,410
+@macro SIT=p=0,510,0 F=110,0,430
+@macro BENCH=p=0,520,0 rp=-90 F=190,0,330 kn=15
+@macro SPLIT=p=0,785,0 F.l=100,0,330 F.r=-100,0,-420 he.r=50 to.r=0
+@macro SIDE=p=0,195,0 rr=90 sa.l=165 ef.l=90 nb=-8
+@macro PULLUP=p=0,1130,0 hf=0 kf=20 af=-30 H=270,2150,0 eb=1,-.6,.2 pr=170
+
+@goblet-squat|quarter|1.6|goblet
+> STAND GOB F=140,0,-8 to=20 kn=22
+> SQUAT
+! knee|膝蓋往內夾 → 朝第二、三趾的方向推開
+! back|下背拱起或骨盆捲入 → 先蹲淺一點,守住背部中立
+! heel|腳跟離地 → 重心放在整個腳掌
+@back-squat|quarter|1.8|backbar=200
+> STAND F=150,0,-8 to=20 kn=22 sf=-35 sa=35 ef=140 sr=45 pr=170
+> SQUAT rp=38
+! back|起立時臀部先抬、背變平 → 髖和肩同時上升
+! knee|膝蓋內夾 → 減重,維持膝對準腳尖
+! foot|重心跑到腳尖 → 槓保持在腳掌中段正上方
+@leg-extension|side|1.5|box=0,470,-60,480,470,460
+> p=0,565,0 rp=-12 hf=78 kf=88 sf=-10 ef=15
+> kf=6
+! hip|臀部離開椅墊 → 坐穩並握住把手
+! knee|用甩的把腳踢直 → 慢慢伸直,頂端停 1 秒
+@rdl|side|1|bar=180
+> STAND H=225,885,90 eb=.5,-.2,-1 pr=170
+> p=0,862,-100 rp=36 nf=-11 H=225,765,100
+> p=0,835,-190 rp=66 nf=-22 H=230,560,95
+! back|弓背把重量往下放 → 髖往後推,背部像一塊板子
+! hand|槓離身體太遠 → 讓槓沿著大腿滑動
+! knee|越蹲越低變成深蹲 → 膝蓋只微彎,角度固定
+@deadlift|side|1|bar=200
+> p=0,540,-270 rp=66 nf=-20 H=230,290,90 eb=.5,-.2,-1 pr=170
+> p=0,745,-190 rp=52 nf=-12 H=225,590,95
+> STAND nf=0 rp=0 H=225,885,90
+! back|起槓時弓背 → 先挺胸、收緊腹部再拉
+! shoulder|手臂彎曲硬拉 → 手臂當繩子,用腳推地
+! hand|槓往前飄 → 貼著小腿和大腿往上
+@hip-thrust|side|1.5|box=0,400,-590,900,400,330;hipbar
+> p=0,190,-60 rp=-42 nf=25 F=130,0,390 kn=10 H=230,330,0 eb=1,-.3,-.6 pr=170
+> p=0,470,0 rp=-88 nf=45 H=220,590,-30
+! back|頂端用腰後仰 → 收肋骨,用臀部推到水平
+! knee|膝蓋內夾 → 膝對準腳尖
+! foot|腳太遠或太近 → 頂端時小腿垂直地面
+@split-squat|side|1.6|
+> SPLIT HIPS
+> p=0,495,-15
+! knee|前膝往內倒 → 對準第二、三趾
+! chest|身體往前趴 → 軀幹保持直立,垂直下降
+! heel|前腳跟浮起 → 前腳整個腳掌踩穩
+@step-up|side|1.8|box=0,330,330,700,330,420
+> p=0,860,-30 rp=12 F.l=100,330,250 F.r=-100,0,-30 HANG
+> p=0,1205,240 rp=0 F.r=-100,330,250
+! foot|只踩腳尖 → 整個腳掌踩上箱子
+! knee|膝蓋內夾 → 膝對準腳尖
+! foot.r|用下方腳蹬地 → 由上方腿出力站起
+@nordic-curl|side|1.4|box=0,170,-420,420,45,120
+> KNEEL GOB
+> p=0,436,211 rp=29 kf=61
+> p=0,286,370 rp=58 kf=32
+! hip|髖部往後折 → 從膝到肩保持一直線
+! back|腰往前塌 → 夾緊臀部、收肋骨
+! knee|突然掉下去 → 慢慢放,撐不住就用手接住
+@leg-curl|side|1.5|box=0,400,-150,480,400,1450
+> p=0,500,0 rp=90 hf=0 kf=5 af=0 sf=165 ef=70 pr=170 nf=-10
+> kf=115
+! pelvis|臀部翹起、腰往下塌 → 骨盆貼穩墊子
+! heel|放下時太快 → 用 2–3 秒慢慢放回
+@calf-raise|side|1.4|box=0,120,160,700,120,240
+> p=0,955,0 F=105,120,-8 he=-22 HANG
+> p=0,1055,40 he=48
+! ankle|腳踝往外翻 → 重量壓在大拇趾球
+! knee|彎膝彈震 → 膝伸直,上下都停一下
+@seated-calf|side|1.3|box=0,410,-40,480,410,420
+> SIT H=110,600,285 eb=1,-.3,-.6 pr=170
+> p=0,510,0 he=38 H=110,660,285
+! heel|幅度太小 → 腳跟放到底,再盡量抬高
+! ankle|腳踝往外倒 → 腳踝保持在腳掌正上方
+@tib-raise|side|1.2|box=0,1700,-330,900,1700,60,1
+> p=0,822,-170 rp=0 F=105,0,140 af=-5
+> af=22
+! foot|只動腳趾 → 整個前腳掌往小腿方向勾
+! hip|臀部離牆擺動 → 臀和背貼牆,膝伸直
+@hip-flexor-march|quarter|1.4|loop=foot
+> STAND HIPS
+> hf.l=95 kf.l=95 af.l=10
+! back|抬膝時身體後仰 → 收肋骨,軀幹直立
+! knee.r|站立腳膝蓋彎曲 → 站立腿伸直,臀部出力
+
+@lateral-lunge|front|1.7|
+> STAND GOB F.l=105,0,-8 F.r=-105,0,-8
+> p=230,540,-190 rp=38 nf=-18 F.l=330,0,-8 F.r=-420,0,-8 kn.l=12
+! knee|膝蓋往內倒 → 膝對準腳尖
+! foot|蹲側腳跟離地 → 臀往後坐,全腳掌踩穩
+! knee.r|另一腿彎曲 → 伸直腿的腳掌保持貼地
+@side-leg-raise|front|1.4|
+> SIDE hf.l=35 kf.l=70 hf.r=-5 kf.r=0 af.r=5 HIPS sa.l=165 ef.l=90 sr.l=0
+> ha.r=32
+! pelvis|骨盆往後倒 → 上下骨盆疊好,身體微微前傾
+! foot.r|腳尖朝上轉 → 腳尖朝前,用腳跟帶動
+! hip.r|抬太高用腰代償 → 約 30 度就夠
+@band-walk|front|1.2|loop=knee
+> p=0,735,-110 rp=25 F.l=130,0,-8 F.r=-130,0,-8 HIPS
+> p=110,735,-110 F.l=350,0,-8
+! knee|膝蓋被帶子拉進來 → 膝一直往外撐
+! pelvis|身體左右搖晃 → 骨盆高度不變,小步移動
+@hip-hike|front|1.4|box=100,120,-20,220,120,320
+> p=0,990,0 rr=-9 ls=9 F.l=95,120,-8 hf.r=0 kf.r=0 ha.r=15 HIPS
+> p=10,996,0 rr=7 ls=-7 ha.r=0
+! knee|用彎膝讓骨盆下降 → 站立膝伸直,只動髖
+! pelvis|身體側倒 → 肩膀維持水平,上下的是骨盆
+@copenhagen|front|2h|box=-850,430,0,330,430,420
+> p=30,345,0 rr=80 ls=-24 hf.r=0 kf.r=5 ha.r=10 hf.l=10 kf.l=15 ha.l=-8 H.l=500,45,235 eb.l=.97,-.26,-.6 pr.l=170 HIPS sa.l=0
+> p=0,430,0 rr=79 ls=0 ha.r=-2 ha.l=-22 H.l=500,45,235
+! pelvis|骨盆往下掉 → 內側大腿往椅面壓,身體成一直線
+! knee.r|膝關節不適 → 改成膝蓋放在椅上的版本
+! shoulder|肩膀塌陷 → 手肘在肩膀正下方,把地推開
+@ball-squeeze|quarter|1.4h|ball.knee=95
+> SUPINE kn=11
+> kn=7
+! knee|瞬間猛夾 → 平穩加力,維持 5–10 秒
+! chest|憋氣 → 維持自然呼吸
+@lateral-step-down|front|1.8|box=110,200,0,260,200,420
+> p=20,1070,0 F.l=100,200,-8 hf.r=5 kf.r=5 HIPS
+> p=30,865,-110 rp=28 hf.r=48 kf.r=5
+! knee|膝蓋往內倒 → 對準第二、三趾
+! pelvis|懸空側骨盆掉下 → 兩側骨盆保持水平
+@band-eversion|front|1.2|box=0,410,-40,480,410,420;band:foot.l=-420,30,430
+> SIT hf.l=85 kf.l=35 af.l=0 hr.l=-8
+> hr.l=9
+! ankle|用大腿帶動 → 小腿不動,只轉腳踝
+! foot|回程放太快 → 慢慢抵抗彈力帶
+@band-inversion|front|1.2|box=0,410,-40,480,410,420;band:foot.l=620,30,430
+> SIT hf.l=85 kf.l=35 af.l=0 hr.l=9
+> hr.l=-8
+! knee|膝蓋跟著轉 → 大腿固定,動作來自腳踝
+! foot|腳趾用力彎曲 → 腳趾放鬆
+
+@clamshell|front|1.4|
+> SIDE hf=48 kf=85 af=0 HIPS sa.l=165 ef.l=90 sr.l=0
+> hr.r=42 ha.r=22
+! pelvis|骨盆往後滾 → 骨盆固定,膝開小一點
+! foot.r|腳跟分開 → 兩腳跟一直靠在一起
+@hip-ir|front|1.3|box=0,410,-40,480,410,420;band:ankle.l=-500,90,430
+> SIT hf.l=88 kf.l=88 af.l=0 hr.l=8
+> hr.l=-28
+! pelvis|身體側傾、臀部抬起 → 兩側坐骨坐穩
+! knee|膝蓋往外跑 → 膝夾小毛巾,位置不動
+@rotational-lunge|quarter|1.8|ball=105
+> STAND H=70,1150,300 eb=.8,-.6,-.4
+> p=170,560,-200 ry=70 rp=22 F.l=430,0,-330 to.l=5 F.r=-110,0,-8 he.r=35 to.r=-60 H.l=480,900,-60 H.r=400,900,-130
+! knee|腳不動硬扭膝蓋 → 腳尖跟著身體一起轉
+! back|只扭腰 → 髖和胸一起轉向後方
+@curtsy-lunge|front|1.7|
+> STAND HIPS
+> p=20,560,-60 rp=18 F.l=95,0,60 F.r=170,0,-400 he.r=50 kn.r=20
+! knee|前膝往內倒 → 前膝對準腳尖
+! pelvis|骨盆跟著轉開 → 骨盆保持朝前
+@tibial-rotation|top|1.3h|box=0,410,-40,480,410,420
+> SIT to=18
+> to=-14
+! knee|大腿跟著轉 → 手扶膝蓋,只轉小腿
+! heel|腳跟離地 → 腳跟當作轉軸
+
+@single-leg-rdl|side|1.9|kb.r
+> STAND HANG F.l=60,0,-8 hf.r=0 kf.r=10
+> p=30,845,-120 rp=78 nf=-20 hf.r=0 kf.r=8 H.r=-110,480,240 eb.r=-.5,-.2,-1 sf.l=75 ef.l=5
+! pelvis|懸空側骨盆往上打開 → 兩側骨盆都朝地面
+! back|弓背去碰地 → 髖後推,背打直,碰不到也沒關係
+! foot|腳踝左右晃 → 大拇趾球、小趾球、腳跟三點踩穩
+@single-leg-bridge|side|1.5h|
+> SUPINE hf.r=45 kf.r=8
+> BRIDGE hf.r=2 kf.r=2
+! pelvis|懸空側骨盆下掉 → 兩側同高
+! back|用腰拱起 → 收肋骨,用臀部推
+! heel|腿後側抽筋 → 腳跟拉近臀部
+@offset-split-squat|quarter|1.7|kb.r
+> SPLIT HANG HIPS sa.r=5 sf.r=0 ef.r=5 sr.r=0
+> p=0,495,-15
+! chest|身體倒向重的一側 → 肩膀和骨盆保持水平
+! knee|前膝往內倒 → 膝對準腳尖
+@pallof-split|front|1.6h|band:hands=1500,900,-10
+> SPLIT p=0,620,-10 H=35,1010,190 eb=1,-.5,-.2 pr=90
+> H=35,1010,465
+! chest|胸口被拉向滑輪 → 胸和骨盆都朝正前方
+! shoulder|聳肩 → 肩膀往下放鬆
+! back|腰後仰 → 肋骨收在骨盆正上方
+@single-leg-balance-reach|quarter|1.8|
+> STAND F.l=50,0,-8 hf.r=30 kf.r=48 HIPS
+> p=30,740,-150 rp=55 nf=-10 hf.r=10 kf.r=25 sf=115 sa=0 sr=0 ef=5
+! knee|膝蓋往內晃 → 對準第二、三趾
+! ankle|腳弓塌陷 → 足部三點踩穩
+@glute-bridge-march|side|1.4|
+> SUPINE BRIDGE
+> hf.l=62 kf.l=90 af.l=0
+! pelvis|抬腳時骨盆掉下或轉動 → 先換成小步抬腳跟
+! back|腰拱起 → 收肋骨,臀部持續出力
+@suitcase-deadlift|front|1|kb.l
+> p=0,540,-270 rp=64 nf=-18 F=120,0,-8 H.l=225,290,80 eb.l=.5,-.2,-1 pr.l=90 sf.r=50 ef.r=5
+> p=0,745,-190 rp=50 nf=-10 H.l=220,590,60
+> STAND rp=0 nf=0 H.l=215,890,10 sf.r=5
+! chest|身體往重量側倒 → 兩肩保持水平
+! back|弓背去拿 → 髖往後坐,背打直
+
+@short-foot|-||
+! foot|腳趾彎曲抓地 → 腳趾放鬆伸長,只縮短腳掌
+! ankle|腳踝往外翻 → 大拇趾球保持貼地
+@toe-yoga|-||
+! foot|整個腳掌跟著抬 → 腳跟和前腳掌不離地
+! foot|做不到就硬撐 → 先用手幫忙固定腳趾
+@towel-curl|-||
+! heel|腳跟離地 → 腳跟固定,只動腳趾
+! foot|速度太快 → 每次抓緊停 1 秒
+
+@push-up|side|1.5|
+> PLANK
+> p=0,208,-480 rp=86 H=210,45,-30 eb=.8,-.7,-.6
+! back|腰往下塌 → 夾臀收腹,身體成一直線
+! elbow|手肘張開成 T 字 → 與軀幹約 45 度
+! neck|頭先往下掉 → 視線看手掌前方地面
+@overhead-press|quarter|1.5|db
+> STAND H=235,1400,40 eb=.8,-1,.2 pr=170
+> H=190,1905,0
+! back|腰後仰把重量推上去 → 夾臀、收肋骨
+! wrist|手腕往後折 → 手腕在手肘正上方
+! shoulder|推到頂還縮著脖子 → 讓肩胛自然上轉
+@pull-up|rear|1.8|fixbar=2240,40
+> PULLUP
+> p=0,1460,-60 rp=-8 lf=-8 eb=1,-1,.1
+! shoulder|懸吊時完全放鬆晃動 → 先把肩胛往下壓再拉
+! pelvis|擺腿借力 → 收腹夾臀,身體穩定
+! elbow|下放太快 → 用 2–3 秒回到手臂伸直
+@lat-pulldown|quarter|1.6|box=0,410,-40,480,410,420;bar=0;band:hands=0,2350,120
+> SIT rp=-6 H=330,1480,90 eb=1,-.8,-.1 pr=170
+> rp=-14 H=330,1090,130
+! back|身體大幅後躺 → 只微微後傾,軀幹不動
+! shoulder|聳肩拉 → 先沉肩,手肘往口袋方向拉
+! hand|拉到頸後 → 拉到鎖骨前方
+@straight-arm-pulldown|side|1.5|bar=0;band:hands=0,1950,1000
+> STAND p=0,870,-20 rp=14 H=180,1420,480 eb=1,-.5,-.3 pr=170
+> H=180,880,190
+! elbow|手肘一直彎 → 微彎後固定,動作來自肩膀
+! chest|身體前後晃 → 收腹,只有手臂在動
+@row|side|1.5|box=0,410,-40,480,410,420;band:hands=0,900,1100
+> SIT F=110,40,520 H=110,900,430 eb=.5,-1,-.8 pr=90
+> H=170,870,110 gp=-8
+! shoulder|聳肩 → 肩膀往下,最後把肩胛往中間收
+! back|身體前後搖 → 軀幹直立不動
+! elbow|手肘往外張 → 手肘貼近身體往後
+@biceps-curl|quarter|1.4|db
+> STAND pr=5 ef=10 sf=0
+> ef=138
+! elbow|手肘往前跑 → 上臂固定貼在身側
+! back|後仰甩重量 → 減重,身體不動
+! wrist|手腕往內勾 → 手腕保持打直
+@hammer-curl|quarter|1.4|db
+> STAND pr=90 ef=10 sf=0
+> ef=135
+! wrist|手腕歪向一邊 → 拇指朝上,手腕中立
+! elbow|手肘前移 → 上臂固定
+@triceps-pushdown|side|1.3|band:hands=0,2000,420
+> STAND rp=8 sf=8 sr=-22 ef=100 pr=140
+> ef=8
+! elbow|手肘前後移動 → 上臂夾在身側不動
+! shoulder|肩膀往前捲 → 挺胸,肩膀往後放
+@overhead-triceps|side|1.5|goblet
+> STAND sf=168 sa=0 sr=-14 ef=112 pr=90
+> ef=12
+! elbow|手肘往外大開 → 手肘朝前,留在耳旁
+! back|腰後仰 → 收肋骨、夾臀
+@front-raise|side|1.4|db
+> STAND pr=170 ef=10 sf=5
+> sf=90
+! back|身體後仰甩上去 → 減重,軀幹直立
+! shoulder|聳肩 → 舉到肩高就停
+@shrug|front|1.1|db
+> STAND HANG
+> gs=13
+! shoulder|肩膀繞圈 → 垂直往上、垂直往下
+! neck|頭往前伸 → 下巴微收
+
+@lateral-raise|front|1.4|db
+> STAND sh=-25 sa=8 ef=12 pr=90
+> sa=88
+! shoulder|聳肩借力 → 減重,想像把手往兩側推遠
+! hand|舉得比肩高太多 → 到肩高就好
+@y-raise|quarter|1.5h|
+> p=0,130,0 rp=90 nf=-8 hf=0 kf=0 af=-70 sf=165 sa=0 sh=0 ef=3 pr=90
+> sf=186 lf=-4
+! neck|抬頭看前面 → 額頭朝地,頸部放鬆
+! shoulder|聳肩到耳朵 → 肩胛往後口袋方向收
+! back|用腰把身體拱起 → 只有手臂離地
+@wall-slide|rear|1.6|box=0,1900,345,1200,1900,50,1
+> STAND H=210,1450,265 eb=.3,-1,.5 pr=90
+> H=290,1730,265
+! back|腰後仰 → 收肋骨,身體貼近牆
+! elbow|前臂離開牆面 → 前臂全程輕推牆
+
+@bench-press|quarter|1.6|box=0,425,-330,300,425,880;bar=200
+> BENCH H=290,1010,-490 eb=.8,-.5,-1 pr=170
+> H=290,725,-430
+! elbow|手肘張開 90 度 → 與軀幹約 45–70 度
+! shoulder|肩膀往前聳 → 肩胛後收下壓,貼穩椅面
+! wrist|手腕往後折 → 槓在手肘正上方
+@incline-press|side|1.6|box=0,425,30,420,425,360;box=0,1008,-327,300,760,50,0,-55;db
+> p=0,520,0 rp=-55 F=170,0,360 H=200,1290,-330 eb=.8,-.7,-.7 pr=170
+> H=250,960,-160
+! shoulder|聳肩 → 肩胛後收下壓
+! back|腰拱離椅背 → 臀和上背貼穩
+@chest-fly|quarter|1.6|box=0,425,-330,300,425,880;db
+> BENCH sf=90 sh=2 ef=18 pr=90
+> sh=78
+! elbow|手肘越彎越多變成推 → 手肘角度固定
+! shoulder|手掉到比身體低太多 → 手肘到肩高就停
+@reverse-fly|quarter|1.4|db
+> p=0,825,-180 rp=68 nf=-15 sf=80 sh=0 ef=14 pr=90
+> sh=78
+! back|弓背 → 髖後推,背打直
+! shoulder|聳肩 → 肩膀遠離耳朵
+! chest|身體上下晃 → 減重,只動手臂
+@face-pull|quarter|1.5|band:hands2=0,1560,1100
+> STAND F.l=100,0,130 F.r=-100,0,-150 H=70,1500,480 eb=1,-.1,-.2 pr=120
+> H=235,1590,85 eb=1,-.35,-.4
+! hand|手比手肘低 → 結束時手在手肘上方
+! neck|頭往前湊 → 頭不動,把繩子拉過來
+! back|腰後仰 → 減重,收肋骨
+@external-rotation|front|1.3|band:hand.l=-900,1130,240
+> STAND ef.l=90 sf.l=0 sa.l=4 sr.l=-45 pr.l=90 HIPS sa.l=4 sf.l=0 ef.l=90 sr.l=-45
+> sr.l=48
+! elbow|手肘離開身體 → 夾一條毛巾
+! wrist|用手腕去翻 → 手腕打直,轉動來自肩膀
+@internal-rotation|front|1.3|band:hand.l=1100,1130,240
+> STAND HIPS sa.l=4 sf.l=0 ef.l=90 pr.l=90 sr.l=45
+> sr.l=-50
+! shoulder|肩膀往前突 → 肩胛穩定,胸口打開
+! elbow|手肘離開身體 → 手肘貼身
+@push-up-plus|side|1.3h|
+> PLANK gp=-10 p=0,385,-475
+> gp=14 p=0,412,-475
+! back|用拱腰代替 → 只有肩胛在動
+! elbow|手肘彎曲 → 手臂全程伸直
+@dip-shrug|front|1.3h|box=420,800,-20,130,800,520;box=-420,800,-20,130,800,520
+> p=0,790,0 hf=20 kf=75 af=-30 H=330,845,0 eb=1,-.2,-1 pr=90 wf=-50 gs=14
+> p=0,840,0 gs=-8
+! elbow|手肘彎曲變成撐體 → 手肘伸直鎖定
+! shoulder|肩膀聳到耳邊放鬆掛著 → 往下推,把身體撐高
+
+@pallof-press|front|1.6h|band:hands=1500,1190,60
+> STAND p=0,855,-10 F=150,0,-8 H=35,1190,190 eb=1,-.6,-.2 pr=90
+> H=35,1190,450
+! chest|身體被拉轉 → 減輕阻力,胸口朝前
+! shoulder|聳肩 → 肩膀往下
+! knee|膝蓋鎖死 → 膝微彎,臀部出力
+@renegade-row|quarter|1.7|db
+> PLANK ha=12 H=190,100,10 wf=0 pr=90 p=0,430,-475 rp=70
+> H.l=200,400,-190 eb.l=.3,-.5,-1
+! pelvis|骨盆跟著轉開 → 雙腳打開,骨盆朝地
+! back|腰往下塌 → 收腹夾臀
+! shoulder.r|支撐側肩膀塌陷 → 把地板推開
+@shoulder-tap|quarter|1.3|
+> PLANK ha=10
+> H.l=-110,480,90 eb.l=.6,-.8,.6 wf.l=0 p=-15,400,-475
+! pelvis|骨盆左右晃 → 雙腳打開、動作放慢
+! back|腰往下塌 → 收腹夾臀
+@single-arm-bench|quarter|1.6|box=0,425,-330,300,425,880;db.l
+> BENCH H.l=200,1010,-490 eb.l=.8,-.6,-1 pr.l=170 sa.r=35 ef.r=20
+> H.l=270,725,-420
+! chest|身體往重量側滾 → 兩側肩胛都貼住椅面
+! foot|腳離地 → 雙腳踩穩,用腳固定身體
+@single-arm-cable-row|quarter|1.5|band:hand.l=60,1080,1300
+> SPLIT p=0,760,0 F.l=100,0,-400 he.l=50 to.l=0 F.r=-100,0,320 he.r=0 H.l=120,1080,480 eb.l=.3,-1,-1 pr.l=90 HIPS
+> H.l=190,1010,90
+! chest|胸口跟著手轉 → 胸和骨盆朝前
+! shoulder|聳肩 → 先沉肩再拉
+@single-arm-cable-press|quarter|1.5|band:hand.l=170,1120,-1300
+> SPLIT p=0,760,0 F.l=100,0,-400 he.l=50 to.l=0 F.r=-100,0,320 he.r=0 H.l=230,1150,120 eb.l=.7,-.3,-1 pr.l=170 HIPS
+> H.l=120,1190,490
+! chest|被往後拉轉 → 收腹,胸口朝前
+! back|腰後仰 → 肋骨收在骨盆上方
+@half-kneel-press|quarter|1.6|db.r
+> HALF H.r=-225,1010,50 eb.r=-.7,-1,.2 pr.r=170 HIPS
+> H.r=-180,1515,0
+! chest|往側邊倒把重量推上去 → 軀幹直立
+! hip.r|髖部往前折 → 夾緊跪地側臀部
+! back|腰後仰 → 收肋骨
+@suitcase-carry|quarter|1|kb.l
+> p=0,855,0 HANG F.l=70,0,230 F.r=-70,0,-250 he.r=38 to=4
+> F.l=70,0,-250 he.l=38 F.r=-70,0,230 he.r=0
+! chest|身體往重量側或反側倒 → 頭頂往上長高
+! shoulder|肩膀被拉垮 → 肩膀往後放,手臂自然垂直
+@bottoms-up-hold|quarter|1.4h|kbup.l
+> STAND HIPS sf.l=30 sa.l=5 ef.l=95 sr.l=25 pr.l=90
+> sf.l=48 ef.l=105
+! wrist|手腕歪掉、壺鈴倒下 → 握緊,手腕打直,周圍淨空
+! back|身體側傾 → 收腹,肩膀水平
+@ab-wheel|side|1.2|wheel
+> KNEEL p=0,491,0 rp=62 lf=22 hf=62 H=110,95,430 eb=1,-.3,-.2 pr=170
+> p=0,429,225 rp=71 lf=13 hf=40 kf=59 H=110,95,870
+> p=0,262,385 rp=80 lf=4 hf=18 kf=28 H=110,95,1290
+! back|腰往下塌 → 塌之前就停,拉回來
+! hip|只有手往前、臀部留在後面 → 髖和肩一起往前
+! elbow|手肘彎曲 → 手臂伸直
+@bear-crawl|quarter|1|
+> QUAD p=0,530,-480 rp=89 hf=off F=90,0,-880 he=65 to=0
+> p=0,530,-440 F.l=90,0,-790 H.r=-175,45,140
+! back|背拱起或臀部左右晃 → 背平,小步移動
+! knee|膝蓋抬太高 → 離地約 3 公分
+
+@dead-bug|side|1.8|
+> SUPINE hf=90 kf=90 af=0 sf=90 sa=0 ef=3 pr=90
+> hf.l=14 kf.l=12 sf.r=172
+! back|腰離開地面 → 縮小幅度,呼氣時肋骨往下收
+! neck|頭抬起、脖子用力 → 頭放鬆放在地上
+@bird-dog|side|1.8h|
+> QUAD
+> hf.l=-4 kf.l=3 af.l=0 H.r=off sf.r=172 ef.r=3 pr.r=90 wf.r=0
+! pelvis|骨盆往一側打開 → 兩側骨盆朝地
+! back|腿抬太高、腰拱起 → 往後伸遠而不是抬高
+! neck|抬頭 → 視線看地面
+@plank|side|1.8h|
+> FOREPLANK p=0,252,-490 rp=80 lf=-6
+> FOREPLANK lf=0
+! back|腰往下塌 → 夾臀,肚臍往脊椎收
+! pelvis|臀部翹高 → 肩、髖、踝成一直線
+! shoulder|肩膀塌在手臂間 → 前臂把地推開
+@side-plank|front|1.8h|
+> p=40,245,0 rr=80 ls=-32 hf=0 kf=0 H.l=523,45,235 eb.l=.97,-.26,-.6 pr.l=170 HIPS
+> p=0,348,0 rr=75 ls=0
+! pelvis|骨盆往下掉 → 髖往天花板推
+! shoulder|肩膀往耳朵擠 → 手肘在肩膀正下方,把地推開
+! chest|身體往前滾 → 肩和骨盆上下疊好
+@side-bend|front|1.5|db.l
+> STAND HANG ls=-8 HIPS sa.l=3 sf.l=0 ef.l=5 sr.l=0
+> ls=26 nb=6
+! chest|往前彎或扭轉 → 只往側邊彎,像在兩片牆中間
+! pelvis|骨盆往旁邊推出去 → 骨盆不動
+@crunch|side|1.4|
+> SUPINE sf=30 sa=20 ef=140 sr=-15
+> lf=34 nf=14
+! neck|用手拉脖子 → 手輕放,下巴與胸口留一個拳頭
+! back|整個坐起來 → 肩胛離地就好,下背貼地
+@hanging-knee-raise|side|1.6|fixbar=2240,40
+> PULLUP H=200,2160,0
+> hf=100 kf=100 rp=-22 lf=22 af=0
+! pelvis|只抬腿、骨盆沒動 → 最後把骨盆往上捲
+! back|身體前後擺盪 → 放慢,回到靜止再做下一下
+@back-extension|side|1.7|box=0,660,60,420,660,260
+> p=0,770,0 rp=95 hf=50 kf=0 af=0 GOB lf=22
+> rp=43 hf=0 lf=0
+! back|抬到最高還往後仰 → 身體成一直線就停
+! neck|抬頭 → 頸部和脊椎連成一線
+@woodchop|front|1.5|band:hands=1300,2000,100
+> STAND p=30,850,0 F=190,0,-8 ry=28 lr=22 H.l=420,1600,240 H.r=350,1600,290 eb=1,-.4,-.3
+> p=-40,790,-40 ry=-32 lr=-24 rp=14 F.l=190,0,-8 he.l=28 to.l=-25 H.l=-120,920,320 H.r=-220,910,280
+! back|只扭腰、腳不動 → 髖和胸一起轉,後腳跟著轉
+! elbow|手臂彎曲用力拉 → 手臂只是傳力,接近伸直
+@rotational-throw|front|0.8|ball=105;box=1250,1700,0,60,1700,1500,1
+> p=-60,800,-40 rp=12 ry=-28 lr=-22 F=230,0,-8 H.l=-190,1000,310 H.r=-330,1000,200 eb=1,-.6,-.4
+> p=90,850,0 rp=4 ry=48 lr=24 he.r=42 to.r=-45 H.l=560,1220,170 H.r=530,1220,90
+! hip|只用手丟 → 後腳蹬地,先轉髖再出手
+! back|扭轉都在腰 → 讓髖和胸椎一起轉
+@vacuum|side|2h|
+> SUPINE
+> lf=2
+! chest|憋氣或胸口鼓起 → 一邊收下腹一邊呼吸
+! back|用力把腰壓扁 → 下腹輕收就好,骨盆不動
+@diaphragm-breathing|side|2.5|
+> SUPINE H=135,240,-230 eb=1,0,-.4 pr=150
+> lf=-3 H=140,252,-230
+! chest|只有上胸和肩膀起伏 → 讓下肋往兩側和後方擴張
+! neck|脖子用力 → 肩頸放鬆,吐氣比吸氣長
+@kegel|-||
+! pelvis|用力夾臀、夾腿或憋氣 → 只有骨盆底往上提
+! pelvis|只收縮不放鬆 → 完全放鬆的時間和收縮一樣長
+
+@chin-tuck|side|1.4h|
+> STAND nf=16
+> nf=-2
+! head|低頭看地板 → 視線水平,頭往正後方平移
+! shoulder|肩膀跟著聳起 → 肩膀放鬆
+@neck-isometric|side|1.5h|
+> STAND H.l=85,1560,190 eb.l=1,-.6,.3 pr.l=170 wf.l=-60
+> H.l=75,1565,180
+! head|頭被推動 → 手和頭力量相等,頭不動
+! neck|用全力 → 三成力就好,持續呼吸
+
+@wrist-curl|side|1.1|box=0,410,-40,480,410,420;db
+> SIT rp=30 lf=14 nf=-15 H=125,625,425 eb=.5,-.3,-1 pr=5 wf=-45
+> wf=48
+! wrist|用手肘或肩膀抬 → 前臂貼在大腿上
+! hand|放下時突然鬆手 → 慢慢放低,握住不鬆
+@wrist-extension|side|1.1|box=0,410,-40,480,410,420;db
+> SIT rp=30 lf=14 nf=-15 H=125,625,425 eb=.5,-.3,-1 pr=175 wf=45
+> wf=-45
+! wrist|往下放太快 → 用 3 秒慢慢放
+! elbow|手肘外側會痛 → 減重,或先改做等長維持
+@pronation-supination|front|1.4|db.l
+> STAND HIPS sa.l=4 sf.l=0 ef.l=90 sr.l=0 pr.l=8
+> pr.l=165
+! elbow|手肘抬起、肩膀跟著轉 → 手肘貼身,只轉前臂
+! wrist|手腕彎曲 → 手腕打直
+@dead-hang|quarter|1.8h|fixbar=2240,40
+> PULLUP p=0,1105,0
+> p=0,1128,0
+! shoulder|完全垮掉掛在關節上 → 肩胛輕輕往下拉
+! hand|只用手指勾 → 整個手掌握住,拇指繞過槓
+@finger-extension|-||
+! hand|只有兩三根手指張開 → 五指平均往外撐
+! wrist|手腕跟著往後翹 → 手腕保持中立
+@pinch-hold|-||
+! hand|拇指關節往內折 → 拇指微彎出力
+! shoulder|聳肩憋氣 → 肩膀放鬆,自然呼吸
+
+@hamstring-stretch|side|2h|box=0,400,560,460,400,300
+> p=0,868,-30 F.r=-80,0,-30 hf.l=62 kf.l=0 af.l=5 HIPS
+> rp=32 hf.l=94 p=0,862,-70
+! back|弓背去碰腳尖 → 背打直,從髖部前傾
+! knee|膝蓋硬壓直 → 可以微彎,不壓迫關節
+@calf-stretch|side|2h|box=0,1900,720,1100,1900,60,1
+> p=0,800,40 rp=6 F.l=95,0,260 F.r=-95,0,-330 to=0 H=170,1270,560 eb=.4,-1,0 pr=170 wf=-70
+> p=0,742,120 rp=12 H=170,1240,560
+! heel.r|後腳跟離地 → 步伐縮短,腳跟踩住
+! foot.r|後腳尖往外開 → 腳尖朝正前方
+@hip-flexor-stretch|side|2h|
+> HALF p=0,488,-60 hf.r=8 kf.r=98 HIPS
+> p=0,474,120 rp=-6 hf.r=-22 kf.r=74
+! back|用腰後仰往前頂 → 先夾臀讓骨盆後傾
+! knee|前膝往內倒 → 前膝對準腳尖
+@adductor-rockback|front|2|
+> QUAD F.l=690,0,-496 to.l=0 hf.l=off
+> p=0,416,-740 rp=88 hf=off hf.r=122 kf.r=124 F.l=690,0,-496 H=175,45,60 
+! back|往後坐時弓背 → 背打直,坐到能維持的位置
+! foot|伸直腿的腳掌翻起 → 腳掌貼地,幅度縮小
+@figure-four|quarter|2h|
+> SUPINE hf.r=70 kf.r=85 af.r=0 hf.l=82 hr.l=58 ha.l=18 kf.l=95 af.l=10
+> hf.r=108 hf.l=112 sf=62 sa=0 ef=25 sr=-10 pr=90
+! knee|膝蓋有扭痛 → 腳踝往上勾,減少角度
+! pelvis|臀部捲離地面 → 尾骨貼地,慢慢拉近
+@side-stretch|front|2h|
+> STAND p=0,850,-20 F.l=-60,0,-120 F.r=-60,0,20 HIPS sf.l=0 sa.l=165 ef.l=15 sr.l=0
+> ls=-32 rr=-6 p=30,842,-20 nb=-6
+! chest|身體往前倒 → 胸口朝前,像貼著牆側彎
+! shoulder|肩膀夾住脖子 → 手往斜上方伸遠
+@open-book|front|2.2|
+> SIDE H.l=520,45,470 eb.l=0,-1,-.3 hf=65 kf=88 af=0 sa.l=0 sf=88 sh=0 ef=5 pr=90 nb=0
+> lr=-42 nr=-28 sh.r=62
+! knee.r|上方膝蓋跟著打開 → 膝夾枕頭,兩膝疊好
+! shoulder.r|硬把手壓到地 → 用吐氣慢慢轉胸口
+@doorway-stretch|quarter|2h|box=480,1900,40,110,1900,120;box=-480,1900,40,110,1900,120
+> STAND p=0,860,-60 F.l=90,0,170 F.r=-90,0,-250 he.r=20 sa=88 sh=0 ef=90 sr=88 pr=170 fi=0
+> p=0,850,60 he.r=38 sh=26
+! shoulder|肩膀聳起、前側刺痛 → 手肘放低一點,退後半步
+! back|用腰往前頂 → 收肋骨,整個身體一起前移
+@upper-trap-stretch|front|2h|
+> STAND H.r=-10,1660,60 eb.r=-1,.2,.2 pr.r=170 sf.l=-12
+> nb=-26 H.r=70,1650,60 gs.l=-6
+! head|用力扳頭 → 只用手的重量
+! shoulder|被伸展側肩膀聳起 → 肩膀往下沉
+@wrist-stretch|side|2h|
+> STAND sf.l=88 sa.l=0 sh.l=-25 ef.l=3 pr.l=5 wf.l=-20 fi.l=0 H.r=-90,1350,470 eb.r=-.8,-1,-.3
+> wf.l=-78 fi.l=-15 H.r=-90,1330,460
+! elbow|手肘彎曲 → 手肘伸直才拉得到前臂
+! hand|用力硬扳 → 有拉力就停,出現麻感放鬆

@@ -1,3 +1,5 @@
+import { FLOOR, mix, point, solve } from '../src/pose.js';
+import { softSegments } from '../src/skin.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -81,7 +83,7 @@ test('female organs keep their normal relations and their source label', () => {
 const T = JSON.parse(fs.readFileSync(new URL('../public/data/training.json', import.meta.url)));
 test('training.json matches the content files and the current models', () => {
   const read = f => fs.readFileSync(new URL('../content/' + f, import.meta.url), 'utf8');
-  assert.deepEqual(JSON.parse(JSON.stringify(buildTraining(read('lines.txt'), read('exercises.txt'), read('muscles.txt'), M.structures, 2))), T, 'run npm run training');
+  assert.deepEqual(JSON.parse(JSON.stringify(buildTraining(read('lines.txt'), read('exercises.txt'), read('muscles.txt'), M.structures, 2, read('demos.txt')))), T, 'run npm run training');
   assert.equal(new Set(T.exercises.map(x => x.id)).size, T.exercises.length);
 });
 test('every limb and trunk muscle has at least one exercise', () => {
@@ -101,4 +103,30 @@ test('fascial lines cross to the other side where they should, and have exercise
   assert.deepEqual(sides('bfl', /latissimus/), ['l']); assert.deepEqual(sides('bfl', /gluteus maximus/), ['r']);
   assert.deepEqual(sides('spl', /rhomboid/), ['r']); assert.deepEqual(sides('spl', /internal oblique/), ['l']); assert.deepEqual(sides('sbl', /soleus/), ['l']);
   for (const l of T.lines) assert.ok(forLine(T, l).length >= 4, l.zh);
+});
+
+test('every exercise has watch points, and every demo is anatomically possible', () => {
+  const LIMIT = { foot: -15, hand: 0, wrist: 15 }, bad = [];
+  for (const x of T.exercises) {
+    assert.ok(x.watch.length >= 2 && x.watch.every(w => w.text.includes(' → ')), `${x.id}: watch points`);
+    if (!x.demo) continue;
+    const P = x.demo.poses; let prev;
+    for (let i = 0; i < P.length - 1; i++) for (let t = 0; t <= 1; t += .05) {
+      const s = solve(mix(P[i], P[i + 1], t)), at = {};
+      for (const n of ['head', 'knee', 'ankle', 'foot', 'elbow', 'wrist', 'hand', 'hip']) for (const k of ['l', 'r']) {
+        const p = at[n + k] = point(s, `${n}.${k}`), y = p[1] - FLOOR;
+        if (y < (LIMIT[n] ?? 20)) bad.push(`${x.id} ${n}.${k} goes ${Math.round(y)} mm below the floor line`);
+        if (prev && Math.hypot(...p.map((v, j) => v - prev[n + k][j])) > 160) bad.push(`${x.id} ${n}.${k} jumps`);
+      }
+      if (s.miss > 60) bad.push(`${x.id} hand or foot misses its target by ${Math.round(s.miss)} mm`);
+      prev = at;
+    }
+  }
+  assert.deepEqual([...new Set(bad)], []);
+  assert.ok(T.exercises.filter(x => x.demo).length >= 95);
+});
+test('limb muscles follow the joints they cross', () => {
+  assert.deepEqual(softSegments('humeral head of pronator teres', 'UL'), ['upperarm', 'forearm', 'hand', 'fingers']);
+  assert.deepEqual(softSegments('teres major', 'UL'), ['girdle', 'upperarm']);
+  assert.deepEqual(softSegments('rectus femoris', 'LL'), ['pelvis', 'thigh', 'shank']);
 });

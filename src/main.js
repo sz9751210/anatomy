@@ -2,6 +2,7 @@ import { Viewer } from './viewer.js';
 import { groupStructures } from './quiz-core.js';
 import { QuizUI } from './quiz-ui.js';
 import { TrainUI } from './train.js';
+import { Demo } from './demo.js';
 import { h, $, store, fill as put } from './util.js';
 
 const REGIONS = { all: '全身', HN: '頭頸', TR: '軀幹', UL: '上肢', LL: '下肢' };
@@ -41,8 +42,12 @@ function visible(i) {
   return M.systems[s.sys].id !== 'muscular' || layerOf(s) >= app.peel;
 }
 app.repaint = () => {
-  const q = app.quizScene;
+  const q = app.quizScene, demo = app.demo.x;
   v.paint(i => {
+    if (demo) { // bones, ligaments and muscles only: the other systems do not follow the pose
+      const id = M.systems[S[i].sys].id, t = app.tone?.get(i); if (!['skeletal', 'joints', 'muscular'].includes(id)) return [0, 0, 0, 0];
+      return t ? [...t, 255] : id === 'muscular' ? [150, 112, 108, app.demo.xray ? 26 : 255] : [...TINT[i], 255];
+    }
     if (q) { const a = q.alpha(i); return [...(q.lit?.has(i) ? HILITE : TINT[i]), a]; }
     const on = app.sel.has(i);
     if (app.iso && !app.iso.has(i)) return [...TINT[i], app.others < 1 && visible(i) ? Math.round(app.others * 90) : 0];
@@ -54,6 +59,7 @@ app.repaint = () => {
 
 /* ---------- selection ---------- */
 app.select = (ids, { fly = false, reveal = false } = {}) => {
+  app.stopDemo();
   app.sel = new Set(ids); app.textCard = null; app.card = null; app.tone = null;
   if (reveal) { ids.forEach(i => app.hidden.delete(i)); if (app.iso && !ids.every(i => app.iso.has(i))) app.iso = null; if (ids.length && app.others === 1) setOthers(.15); }
   if (fly && ids.length) v.focus(ids, { dir: app.outward(ids), pad: 1.6, min: 60 });
@@ -61,9 +67,12 @@ app.select = (ids, { fly = false, reveal = false } = {}) => {
 };
 /** Highlight a set of structures with its own colours and its own card (fascial lines, exercises). */
 app.show = (ids, { tone, dir }, card) => {
-  app.select(ids, { reveal: true }); app.tone = tone; app.card = card; v.focus(ids, { dir, pad: 1.15, min: 90 });
+  app.select(ids, { reveal: true }); app.tone = tone; app.card = card; ids.length && v.focus(ids, { dir, pad: 1.15, min: 90 });
   app.repaint(); renderCard(); $('#right').scrollTop = 0;
 };
+app.demo = new Demo(app);
+app.startDemo = x => { v.setClip(null); $('#labels').replaceChildren(); if (app.demo.start(x)) app.repaint(); };
+app.stopDemo = () => { if (!app.demo.x) return; app.demo.stop(); if (clip.value) v.setClip(clip.value, cut.value / 100); };
 const train = new TrainUI(app, T);
 /** Look from whichever side of the body the structure is nearest to. */
 app.outward = ids => {
@@ -80,7 +89,7 @@ canvas.addEventListener('pointerup', e => {
   const id = v.pick(e.clientX, e.clientY);
   if (app.quizScene) return app.quizScene.onPick?.(id);
   if (e.shiftKey || e.metaKey || e.ctrlKey) { const s = new Set(app.sel); if (id >= 0) s.has(id) ? s.delete(id) : s.add(id); app.select([...s]); }
-  else app.select(id >= 0 ? [id] : []);
+  else if (id >= 0 || !app.demo.x) app.select(id >= 0 ? [id] : []);
 });
 canvas.addEventListener('dblclick', () => !app.quizScene && app.sel.size && v.focus([...app.sel], { pad: 1.6 }));
 
@@ -200,11 +209,11 @@ function renderTools() {
   const labels = h('input', { type: 'checkbox', checked: app.labels, onchange: () => { app.labels = labels.checked; drawLabels(); } });
   $('#tools').replaceChildren(h('label', {}, '區域', region), h('label', {}, '肌肉層次', peel), h('label', {}, '其他結構', others), h('label', {}, '切面', clip), cut, h('label', {}, labels, '名稱標籤'), h('button', { onclick: act.reset, textContent: '重設' }));
 }
-$('#views').replaceChildren(...Object.entries({ front: '前', back: '後', left: '左', right: '右', top: '上', bottom: '下' }).map(([k, t]) => h('button', { textContent: t, 'aria-label': `${t}面觀`, onclick: () => v.view(k, app.quizScene?.frame ?? (app.iso ? [...app.iso] : app.region === 'all' ? null : S.flatMap((s, i) => (s.sys === 0 && (s.region === app.region || (app.region === 'TR' && /hip bone$/.test(s.en))) ? [i] : [])))) })));
+$('#views').replaceChildren(...Object.entries({ front: '前', back: '後', left: '左', right: '右', top: '上', bottom: '下' }).map(([k, t]) => h('button', { textContent: t, 'aria-label': `${t}面觀`, onclick: () => app.demo.x ? app.demo.look({ front: [0, .05, 1], back: [0, .05, -1], left: [1, .05, 0], right: [-1, .05, 0], top: [0, 1, .01], bottom: [0, -1, .01] }[k]) : v.view(k, app.quizScene?.frame ?? (app.iso ? [...app.iso] : app.region === 'all' ? null : S.flatMap((s, i) => (s.sys === 0 && (s.region === app.region || (app.region === 'TR' && /hip bone$/.test(s.en))) ? [i] : [])))) })));
 
 function drawLabels() {
   const L = $('#labels'); L.replaceChildren();
-  if (!app.labels || app.quizScene) return;
+  if (!app.labels || app.quizScene || app.demo.x) return;
   const W = L.clientWidth, H = L.clientHeight, placed = [], seen = new Set();
   for (const p of v.visible()) {
     const g = groupOf[p.id]; if (p.n < 6 || seen.has(g)) continue;
@@ -221,6 +230,7 @@ v.onIdle = drawLabels;
 /* ---------- modes ---------- */
 const quiz = new QuizUI(app);
 app.mode = m => {
+  app.stopDemo();
   $('#tab-explore').classList.toggle('on', m === 'explore'); $('#tab-quiz').classList.toggle('on', m === 'quiz');
   document.body.classList.toggle('quiz', m === 'quiz'); $('#labels').replaceChildren();
   if (m === 'quiz') { v.setClip(null); quiz.setup(); } else { app.quizScene = null; if (clip.value) v.setClip(clip.value, cut.value / 100); renderLeft(); app.repaint(); renderCard(); }

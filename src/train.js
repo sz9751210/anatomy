@@ -43,14 +43,20 @@ export class TrainUI {
       help.length ? h('h3', { textContent: main.length ? '也會協同參與' : '以協同方式參與的動作' }) : null, help.length ? this.moves(help, main.length ? 3 : 5) : null,
       on.length ? h('h3', { textContent: '所屬筋膜線' }) : null, ...on.map(l => this.lineRow(l)), all.length ? h('p', { class: 'mute', textContent: CAUTION }) : null];
   }
-  showMove(x) {
+  /** Numbered watch points; the numbers match the dots on the moving body. */
+  watch(x) {
+    return h('ol', { class: 'watch' }, ...(x.watch || []).map((w, i) => { const [bad, good] = w.text.split(' → '), b = h('button', { 'aria-pressed': 'false', onclick: () => { const on = this.app.demo.mark(i); b.parentElement.parentElement.querySelectorAll('button').forEach((e, k) => e.setAttribute('aria-pressed', String(k === on))); } }, h('i', { textContent: i + 1 }), h('span', {}, h('s', { textContent: bad }), h('b', { textContent: good }))); return h('li', {}, b); }));
+  }
+  showMove(x, demo = true) {
     const { app, T } = this, p = x.p.flatMap(t => this.byTarget[t]), s = x.s.flatMap(t => this.byTarget[t]), tone = new Map([...s.map(i => [i, [240, 178, 74]]), ...p.map(i => [i, [70, 214, 190]])]);
     const chips = (ts, c) => h('div', { class: 'chips ' + c }, ...ts.map(t => h('button', { textContent: T.targets[t].zh, disabled: !this.byTarget[t].length, onclick: () => app.select(this.byTarget[t], { fly: true, reveal: true }) })));
-    app.show([...p, ...s], { tone, dir: this.dirOf(p) }, () => [h('p', { class: 'topic', textContent: this.tags(x) }), h('h2', { textContent: x.zh }), h('p', { class: 'en', textContent: x.en }),
+    const toggle = !x.demo ? h('p', { class: 'mute', textContent: '這個動作幅度太小或來自體內,沒有 3D 示範,請看下方重點。' }) : h('button', { class: 'wide', disabled: !app.ready, textContent: !app.ready ? '模型載入中,稍後可看示範' : demo ? '改看肌肉位置' : '看動作示範', onclick: () => this.showMove(x, !demo) });
+    app.show([...p, ...s], { tone, dir: this.dirOf(p) }, () => [h('p', { class: 'topic', textContent: this.tags(x) }), h('h2', { textContent: x.zh }), h('p', { class: 'en', textContent: x.en }), toggle,
       h('p', { class: 'mute', textContent: `${x.region.map(r => REGION[r]).join('、')} · 器材:${x.equip.join('、')}` }),
-      h('h3', { textContent: '做法' }), h('p', { textContent: x.how }), h('div', { class: 'note' }, h('h3', { textContent: '注意' }), h('p', { textContent: x.care })),
+      h('h3', { textContent: '做法' }), h('p', { textContent: x.how }), h('h3', { textContent: '常見錯誤與修正' }), this.watch(x), h('div', { class: 'note' }, h('h3', { textContent: '安全提醒' }), h('p', { textContent: x.care })),
       h('h3', { textContent: '主要肌肉' }), chips(x.p, 'main'), x.s.length ? h('h3', { textContent: '協同肌肉' }) : null, x.s.length ? chips(x.s, 'help') : null,
       x.lines.length ? h('h3', { textContent: '相關筋膜線' }) : null, ...x.lines.map(id => this.lineRow(T.lines.find(l => l.id === id))), h('p', { class: 'mute', textContent: CAUTION })]);
+    if (demo && x.demo && app.ready) app.startDemo(x);
   }
   /** Look from the side where most of the working muscle is. */
   dirOf(ids) { const S = this.app.m.structures, z = ids.reduce((s, i) => s + (S[i].c[2] - (Math.abs(S[i].c[0]) > 170 ? 60 : 80)) * S[i].r, 0); return [.45, .05, z < 0 ? -1 : 1]; }

@@ -1,11 +1,15 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { SEGMENTS } from './pose.js';
+import { boneSamples, skinChunk } from './skin.js';
+import { splitSide } from '../scripts/lib.mjs';
 import { MeshoptDecoder } from 'meshoptimizer/decoder';
 
 // All structures of a file share one geometry. A small texture holds colour + alpha per structure,
 // so hiding, ghosting and highlighting never touch the geometry (about 13 draw calls in total).
 const VERT = `
-  attribute vec4 p; attribute vec4 n;
+  attribute vec4 p; attribute vec4 n; attribute vec4 si; attribute vec4 sw;
+  uniform bool posed; uniform mat4 bones[${SEGMENTS.length}];
   uniform sampler2D table; uniform vec3 origin; uniform float q; uniform int pass;
   varying vec3 vN, vW, vV; varying vec4 vC; flat varying int vId;
   void main() {
@@ -13,9 +17,10 @@ const VERT = `
     vC = texelFetch(table, ivec2(vId % 64, vId / 64), 0);
     bool solid = vC.a > .99;
     if (vC.a < .004 || (pass == 0 && !solid) || (pass == 1 && solid)) { gl_Position = vec4(2., 2., 2., 1.); return; }
-    vW = origin + p.xyz * q;
+    vW = origin + p.xyz * q; vec3 N = n.xyz;
+    if (posed) { mat4 B = bones[int(si.x)] * sw.x + bones[int(si.y)] * sw.y + bones[int(si.z)] * sw.z + bones[int(si.w)] * sw.w; vW = (B * vec4(vW, 1.)).xyz; N = mat3(B) * N; }
     vec4 mv = viewMatrix * vec4(vW, 1.);
-    vV = mv.xyz; vN = mat3(viewMatrix) * n.xyz;
+    vV = mv.xyz; vN = mat3(viewMatrix) * N;
     gl_Position = projectionMatrix * mv;
   }`;
 const CLIP = `if (dot(vW, clip.xyz) > clip.w) discard;`;
@@ -51,6 +56,7 @@ export class Viewer {
     const rows = Math.ceil(manifest.structures.length / 64);
     this.table = new THREE.DataTexture(new Uint8Array(64 * rows * 4), 64, rows);
     const uniforms = { table: { value: this.table }, origin: { value: new THREE.Vector3(...manifest.origin) }, q: { value: manifest.q }, clip: { value: new THREE.Vector4(0, 0, 0, 1) } };
+    uniforms.posed = { value: false }; uniforms.bones = { value: new Float32Array(16 * SEGMENTS.length) }; this.u = uniforms; this.chunks = {};
     this.clip = uniforms.clip.value;
     const mat = (pass, fragmentShader, o) => new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader, uniforms: { ...uniforms, pass: { value: pass } }, side: THREE.DoubleSide, ...o });
     this.solid = mat(0, FRAG); this.ghost = mat(1, FRAG, { transparent: true });
@@ -77,8 +83,20 @@ export class Viewer {
     for (const [group, material] of [[this.solids, this.solid], [this.ghosts, this.ghost]]) {
       const mesh = new THREE.Mesh(g, material); mesh.frustumCulled = false; group.add(mesh);
     }
-    this.invalidate();
+    this.chunks[s.sys] = { g, nv: s.nv }; this.invalidate();
   }
+
+  /** Posing needs the bones and muscles, weighted once on first use. */
+  canPose() {
+    if (!['skeletal', 'joints', 'muscular', 'zanatomy'].every(k => this.chunks[k])) return false;
+    if (!this.skinned) {
+      const bases = this.m.structures.map(s => splitSide(s.en).base), arg = k => ({ p: this.chunks[k].g.attributes.p.array, nv: this.chunks[k].nv, m: this.m, bases }), samples = boneSamples(arg('skeletal'));
+      for (const k of ['skeletal', 'joints', 'muscular', 'zanatomy']) { const { si, sw } = skinChunk({ ...arg(k), samples }), g = this.chunks[k].g; g.setAttribute('si', new THREE.BufferAttribute(si, 4)); g.setAttribute('sw', new THREE.BufferAttribute(sw, 4, true)); }
+      this.skinned = true;
+    }
+    return true;
+  }
+  setPose(m) { this.u.posed.value = !!m; if (m) this.u.bones.value.set(m); this.invalidate(); }
 
   /** paint(id) -> [r, g, b, a] in 0..255; a = 0 hidden, 255 solid, anything between is a ghost. */
   paint(fn) {
@@ -112,7 +130,7 @@ export class Viewer {
       if (k === 1) this.fly = null;
       this.invalidate();
     }
-    this.controls.update();
+    this.controls.update(); this.onFrame?.(now);
     if (this.dirty) { this.dirty = false; this.renderer.render(this.scene, this.camera); }
     if (this.idleAt && now > this.idleAt && !this.fly) { this.idleAt = 0; this.onIdle(); }
   }
